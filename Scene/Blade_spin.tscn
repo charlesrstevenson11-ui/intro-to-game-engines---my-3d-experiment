@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://c1t85vpfmseeu"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_n048l"]
+size = Vector3(0.7845154, 0.16793633, 0.58167267)
+
+[sub_resource type="Animation" id="Animation_0wtb8"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CSGTorus3D:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 1.8334285, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_cdgle"]
+resource_name = "new_animation"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CSGTorus3D:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 1.8334285, 0), Vector3(0, 2.895728, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_hkb38"]
+_data = {
+&"RESET": SubResource("Animation_0wtb8"),
+&"new_animation": SubResource("Animation_cdgle")
+}
+
+[node name="Node3D" type="Node3D" unique_id=446536937]
+
+[node name="AnimatableBody3D" type="AnimatableBody3D" parent="." unique_id=766938994]
+transform = Transform3D(-0.39545858, 0, 0.4290764, 0, 1, 0, -0.28611588, 0, -0.5930533, 0, 0, 0)
+
+[node name="CSGTorus3D" type="CSGTorus3D" parent="AnimatableBody3D" unique_id=164714001]
+transform = Transform3D(-0.16000123, 0, 0.79935396, 0, 0.21483128, 0, -0.5951497, 0, -0.21489991, 0, 0.055641167, 0)
+autosmooth = true
+use_collision = true
+inner_radius = 0.072
+outer_radius = 0.002
+sides = 3
+ring_sides = 3
+smooth_faces = false
+
+[node name="CSGPolygon3D2" type="CSGPolygon3D" parent="AnimatableBody3D/CSGTorus3D" unique_id=341916526]
+transform = Transform3D(0.03638096, 0.5962169, 0.013310671, 0.021308083, -0.4088391, 0.019483807, 0.62695503, -0.020702928, -0.0014345692, -0.05435089, 0.0100440495, -0.40701416)
+polygon = PackedVector2Array(-0.11590409, -0.0112618655, 0.049476683, 0.4526781, -0.037782073, 0.019232169, 0.62729484, 0.02315905)
+smooth_faces = true
+
+[node name="CSGPolygon3D3" type="CSGPolygon3D" parent="AnimatableBody3D/CSGTorus3D" unique_id=1238809460]
+transform = Transform3D(-0.6169181, -0.1252205, -0.0018525268, 0.021308081, -0.40883902, 0.019483805, -0.11750637, 0.58328646, 0.013258962, 0.36059216, 0.0100440495, 0.058047533)
+polygon = PackedVector2Array(-0.11590409, -0.0112618655, 0.049476683, 0.4526781, -0.037782073, 0.019232169, 0.62729484, 0.02315905)
+smooth_faces = true
+
+[node name="CSGPolygon3D4" type="CSGPolygon3D" parent="AnimatableBody3D/CSGTorus3D" unique_id=1307108566]
+transform = Transform3D(0.59679097, -0.17252202, -0.0047916053, 0.021308074, -0.40883908, 0.019483807, -0.19554053, -0.5710861, -0.012500897, -0.31944486, 0.0100440495, 0.11007559)
+polygon = PackedVector2Array(-0.11590409, -0.0112618655, 0.049476683, 0.4526781, -0.037782073, 0.019232169, 0.61050546, 0.006254036)
+smooth_faces = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="AnimatableBody3D" unique_id=1354967659]
+transform = Transform3D(-0.7224531, 0, -0.69141996, 0, 1, 0, 0.69141996, 0, -0.7224531, 0.00045140507, 0.06920223, -0.0147826625)
+shape = SubResource("BoxShape3D_n048l")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="AnimatableBody3D" unique_id=1090520078]
+libraries/ = SubResource("AnimationLibrary_hkb38")
+autoplay = &"new_animation"
+speed_scale = 20.0
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="AnimatableBody3D" unique_id=2086826254]
+transform = Transform3D(-0.16000119, 0, 0.7993541, 0, 0.21482801, 0, -0.59514964, 0, -0.21489981, -0.00549421, -0.09574618, 0.0016139378)
+radius = 0.024902344
+height = 1.3901367

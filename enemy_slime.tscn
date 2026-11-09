@@ -1,0 +1,772 @@
+[gd_scene format=3 uid="uid://cnalslgcgpg53"]
+
+[ext_resource type="PackedScene" uid="uid://cuahow71efw5f" path="res://enemy_saliva.tscn" id="1_acxig"]
+[ext_resource type="PackedScene" uid="uid://ch53sm553f2eg" path="res://addons/Blender_Assets/Pumpkin_slime.glb" id="1_b3bix"]
+[ext_resource type="Texture2D" uid="uid://ddprscrpsofah" path="res://demo/assets/textures/ground037_alb_ht.png" id="2_shn5r"]
+[ext_resource type="Texture2D" uid="uid://bkjxl00xvv15q" path="res://Assets/textures/brass_vase_03_rough_4k.exr" id="3_acxig"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vy7t3"]
+albedo_color = Color(0.3327879, 0.33522645, 0.015188103, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pv72e"]
+albedo_texture = ExtResource("2_shn5r")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cqpw0"]
+albedo_texture = ExtResource("3_acxig")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0pw4q"]
+albedo_texture = ExtResource("3_acxig")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_q1ech"]
+albedo_texture = ExtResource("3_acxig")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w1v8u"]
+albedo_texture = ExtResource("3_acxig")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g6cog"]
+albedo_texture = ExtResource("3_acxig")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_n77ji"]
+albedo_texture = ExtResource("3_acxig")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3pvb0"]
+albedo_texture = ExtResource("3_acxig")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vosjy"]
+albedo_texture = ExtResource("3_acxig")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ika8y"]
+albedo_texture = ExtResource("3_acxig")
+
+[sub_resource type="Animation" id="Animation_b3bix"]
+resource_name = "Enemy_Idle"
+length = 2.0
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Pumpkin_slime/Sphere_003:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.12103498, 1.2487663, -0.0048098564), Vector3(0.21804261, 1.2487663, -0.0048098564)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Pumpkin_slime/Cone:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(1.1481138, 1.5235015, 0.005140534), Vector3(1.2451215, 1.5235015, 0.005140534)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Pumpkin_slime/Sphere_002:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.0017147064, 1.2487663, 0.003963232), Vector3(0.0017147064, 1.2336918, 0.003963232)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Pumpkin_slime/Sphere_004:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.0017147064, 1.2487663, 0.0038883388), Vector3(0.0017147064, 1.2336918, 0.0038883388)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Pumpkin_slime/Sphere_001:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.0017147064, 1.2487663, 0.003963232), Vector3(0.0017147064, 1.2336918, 0.003963232)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Pumpkin_slime/Sphere:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.0017147064, 1.2487663, 0.003963232), Vector3(0.0017147064, 1.2336918, 0.003963232)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Pumpkin_slime/Cylinder:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-0.023943253, 2.0436428, -0.009592498), Vector3(-0.023943253, 2.0285683, -0.009592498)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Pumpkin_slime/Cylinder_001:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-0.023943253, 2.1920907, -0.017130839), Vector3(-0.023943253, 2.1770163, -0.017130839)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Pumpkin_slime/Cone_004:position")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.90413165, 1.3255752, 0.05980762), Vector3(0.90413165, 1.2298054, 0.05980762)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Pumpkin_slime/Cone_001:position")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.90413165, 1.3255752, 0.16393597), Vector3(0.90413165, 1.2298054, 0.16393597)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Pumpkin_slime/Cone_003:position")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.90413165, 1.3255752, -0.054879785), Vector3(0.90413165, 1.2298054, -0.054879785)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Pumpkin_slime/Cone_002:position")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.90413165, 1.3255752, -0.20644249), Vector3(0.90413165, 1.2298054, -0.20644249)]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Pumpkin_slime/Cone_005:position")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.90956384, 1.1081505, -0.07720977), Vector3(0.90956384, 1.1931112, -0.07720977)]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("Pumpkin_slime/Cone_006:position")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.9005636, 1.105256, 0.037087366), Vector3(0.9005636, 1.1902167, 0.037087366)]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("Pumpkin_slime/Cone_007:position")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.8886695, 1.1014308, 0.18694513), Vector3(0.8886695, 1.1863915, 0.18694513)]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("Pumpkin_slime/Cone_008:position")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.9177296, 1.1107767, -0.18090904), Vector3(0.9177296, 1.1957374, -0.18090904)]
+}
+
+[sub_resource type="Animation" id="Animation_k8dlg"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Pumpkin_slime/Sphere_003:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.12103498, 1.2487663, -0.0048098564)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Pumpkin_slime/Cone:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(1.1481138, 1.5235015, 0.005140534)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Pumpkin_slime/Sphere_002:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.0017147064, 1.2487663, 0.003963232)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Pumpkin_slime/Sphere_004:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.0017147064, 1.2487663, 0.0038883388)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Pumpkin_slime/Sphere_001:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.0017147064, 1.2487663, 0.003963232)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Pumpkin_slime/Sphere:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.0017147064, 1.2487663, 0.003963232)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Pumpkin_slime/Cylinder:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.023943253, 2.0436428, -0.009592498)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Pumpkin_slime/Cylinder_001:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.023943253, 2.1920907, -0.017130839)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Pumpkin_slime/Cone_004:position")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.90413165, 1.3255752, 0.05980762)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Pumpkin_slime/Cone_001:position")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.90413165, 1.3255752, 0.16393597)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Pumpkin_slime/Cone_003:position")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.90413165, 1.3255752, -0.054879785)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Pumpkin_slime/Cone_002:position")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.90413165, 1.3255752, -0.20644249)]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Pumpkin_slime/Cone_005:position")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.90956384, 1.1081505, -0.07720977)]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("Pumpkin_slime/Cone_006:position")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.9005636, 1.105256, 0.037087366)]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("Pumpkin_slime/Cone_007:position")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.8886695, 1.1014308, 0.18694513)]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("Pumpkin_slime/Cone_008:position")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.9177296, 1.1107767, -0.18090904)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_shn5r"]
+_data = {
+&"Enemy_Idle": SubResource("Animation_b3bix"),
+&"RESET": SubResource("Animation_k8dlg")
+}
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_u2d4l"]
+inherit_velocity_ratio = 0.65
+gravity = Vector3(0, -9, 0)
+scale_min = 0.19999999
+scale_max = 0.19999999
+scale_over_velocity_min = 663.26996
+scale_over_velocity_max = 663.26996
+turbulence_enabled = true
+turbulence_noise_strength = 8.04
+turbulence_noise_speed_random = 2.0
+collision_mode = 1
+collision_friction = 0.0
+collision_bounce = 0.0
+sub_emitter_mode = 1
+sub_emitter_frequency = 4.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jrx5g"]
+shading_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.36078432, 0.5411765, 0.09019608, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_n048l"]
+material = SubResource("StandardMaterial3D_jrx5g")
+
+[node name="Enemy_slime" type="Node3D" unique_id=1168698442]
+
+[node name="Pumpkin_slime" parent="." unique_id=1405512709 instance=ExtResource("1_b3bix")]
+
+[node name="Sphere" parent="Pumpkin_slime" index="0" unique_id=1083544699]
+transform = Transform3D(0.5041191, 0, 0.2855192, 0, 0.7322728, 0, -0.16135351, 0, 0.8920518, 0.0017147064, 1.2487663, 0.003963232)
+surface_material_override/0 = SubResource("StandardMaterial3D_vy7t3")
+
+[node name="Sphere_001" parent="Pumpkin_slime" index="1" unique_id=1386247424]
+transform = Transform3D(0.578237, 0, -0.23965983, 0, 0.7322728, 0, 0.15349598, 0, 0.9028261, 0.0017147064, 1.2487663, 0.003963232)
+surface_material_override/0 = SubResource("StandardMaterial3D_vy7t3")
+
+[node name="Sphere_002" parent="Pumpkin_slime" index="2" unique_id=1590645653]
+transform = Transform3D(0.28798464, 0, 0.7812358, 0, 0.7322728, 0, -0.32300976, 0, 0.69652355, 0.0017147064, 1.2487663, 0.003963232)
+surface_material_override/0 = SubResource("StandardMaterial3D_vy7t3")
+
+[node name="Sphere_003" parent="Pumpkin_slime" index="3" unique_id=592713990]
+transform = Transform3D(-0.04430454, 0, 1.0052019, 0, 0.7322728, 0, -0.6798682, 0, -0.065505356, 0.12103498, 1.2487663, -0.0048098564)
+material_override = SubResource("StandardMaterial3D_pv72e")
+surface_material_override/0 = SubResource("StandardMaterial3D_vy7t3")
+
+[node name="Torus" parent="Pumpkin_slime" index="4" unique_id=42347538]
+surface_material_override/0 = SubResource("StandardMaterial3D_vy7t3")
+
+[node name="Cylinder" parent="Pumpkin_slime" index="5" unique_id=382385503]
+surface_material_override/0 = SubResource("StandardMaterial3D_vy7t3")
+
+[node name="Cylinder_001" parent="Pumpkin_slime" index="6" unique_id=1023847886]
+surface_material_override/0 = SubResource("StandardMaterial3D_vy7t3")
+
+[node name="Sphere_004" parent="Pumpkin_slime" index="7" unique_id=897127862]
+transform = Transform3D(0.2762531, 0, -0.8056367, 0, 0.7322728, 0, 0.33309856, 0, 0.66814953, 0.0017147064, 1.2487663, 0.0038883388)
+surface_material_override/0 = SubResource("StandardMaterial3D_vy7t3")
+
+[node name="Cone" parent="Pumpkin_slime" index="8" unique_id=1323032125]
+transform = Transform3D(0.013774041, 0.2831312, -0.013705339, 0.034412228, -0.120953694, -0.029117426, 0.029521802, 0.008889192, 0.040335387, 1.1481138, 1.5235015, 0.005140534)
+material_override = SubResource("StandardMaterial3D_cqpw0")
+surface_material_override/0 = SubResource("StandardMaterial3D_vy7t3")
+
+[node name="Cone_001" parent="Pumpkin_slime" index="9" unique_id=1881690123]
+material_override = SubResource("StandardMaterial3D_0pw4q")
+surface_material_override/0 = SubResource("StandardMaterial3D_vy7t3")
+
+[node name="Cone_002" parent="Pumpkin_slime" index="10" unique_id=988320178]
+transform = Transform3D(0.018906023, 0.046453454, -0.017691234, 0.010849169, -0.08544431, -0.008804227, 0.017360931, 0.002808011, 0.024767648, 0.90413165, 1.3255752, -0.20644249)
+material_override = SubResource("StandardMaterial3D_q1ech")
+surface_material_override/0 = SubResource("StandardMaterial3D_vy7t3")
+
+[node name="Cone_003" parent="Pumpkin_slime" index="11" unique_id=651783171]
+transform = Transform3D(0.018906023, 0.046453454, -0.017691234, 0.010849169, -0.08544431, -0.008804227, 0.017360931, 0.002808011, 0.024767648, 0.90413165, 1.3255752, -0.054879785)
+material_override = SubResource("StandardMaterial3D_w1v8u")
+surface_material_override/0 = SubResource("StandardMaterial3D_vy7t3")
+
+[node name="Cone_004" parent="Pumpkin_slime" index="12" unique_id=258466640]
+transform = Transform3D(0.018906023, 0.046453454, -0.017691234, 0.010849169, -0.08544431, -0.008804227, 0.017360931, 0.002808011, 0.024767648, 0.90413165, 1.3255752, 0.05980762)
+material_override = SubResource("StandardMaterial3D_g6cog")
+surface_material_override/0 = SubResource("StandardMaterial3D_vy7t3")
+
+[node name="Cone_005" parent="Pumpkin_slime" index="13" unique_id=284876821]
+transform = Transform3D(0.02070625, 0.042400092, -0.016092926, -0.009528972, 0.08752873, 0.008605768, -0.016031034, 0.0027376933, -0.025901526, 0.90956384, 1.1081505, -0.07720977)
+material_override = SubResource("StandardMaterial3D_n77ji")
+surface_material_override/0 = SubResource("StandardMaterial3D_vy7t3")
+
+[node name="Cone_006" parent="Pumpkin_slime" index="14" unique_id=286619091]
+transform = Transform3D(0.02070625, 0.042400092, -0.016092926, -0.009528972, 0.08752873, 0.008605768, -0.016031034, 0.0027376933, -0.025901526, 0.9005636, 1.105256, 0.037087366)
+material_override = SubResource("StandardMaterial3D_3pvb0")
+surface_material_override/0 = SubResource("StandardMaterial3D_vy7t3")
+
+[node name="Cone_007" parent="Pumpkin_slime" index="15" unique_id=425593026]
+transform = Transform3D(0.02070625, 0.042400092, -0.016092926, -0.009528972, 0.08752873, 0.008605768, -0.016031034, 0.0027376933, -0.025901526, 0.8886695, 1.1014308, 0.18694513)
+material_override = SubResource("StandardMaterial3D_vosjy")
+surface_material_override/0 = SubResource("StandardMaterial3D_vy7t3")
+
+[node name="Cone_008" parent="Pumpkin_slime" index="16" unique_id=705119854]
+transform = Transform3D(0.02070625, 0.042400092, -0.016092926, -0.009528972, 0.08752873, 0.008605768, -0.016031034, 0.0027376933, -0.025901526, 0.9177296, 1.1107767, -0.18090904)
+material_override = SubResource("StandardMaterial3D_ika8y")
+surface_material_override/0 = SubResource("StandardMaterial3D_vy7t3")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=739334915]
+libraries/ = SubResource("AnimationLibrary_shn5r")
+autoplay = &"Enemy_Idle"
+speed_scale = 10.0
+
+[node name="enemy_saliva" parent="." unique_id=1374544642 instance=ExtResource("1_acxig")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2521136, 1.4041195, 0.21432433)
+
+[node name="GPUParticles3D" parent="enemy_saliva" index="0" unique_id=1743689533]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35999584, -0.3105365, -0.12442505)
+gi_mode = 2
+emitting = true
+amount = 1000
+explosiveness = 0.12
+fixed_fps = 20
+draw_passes = 4
+draw_pass_2 = null
+draw_pass_3 = null
+draw_pass_4 = null
+
+[node name="GPUParticles3D3" type="GPUParticles3D" parent="enemy_saliva" unique_id=919440954]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.545225, -0.34733093, 0.039533913)
+gi_mode = 2
+amount = 1000
+lifetime = 2.5599999999999996
+interp_to_end = 0.1
+speed_scale = 0.15
+explosiveness = 0.12
+fixed_fps = 20
+process_material = SubResource("ParticleProcessMaterial_u2d4l")
+draw_passes = 4
+draw_pass_1 = SubResource("SphereMesh_n048l")
+draw_pass_2 = null
+draw_pass_3 = null
+draw_pass_4 = null
+
+[node name="GPUParticles3D4" type="GPUParticles3D" parent="enemy_saliva" unique_id=1771508921]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.24144602, -0.34733093, -0.37935448)
+gi_mode = 2
+amount = 1000
+lifetime = 2.5599999999999996
+interp_to_end = 0.1
+speed_scale = 0.15
+explosiveness = 0.12
+fixed_fps = 20
+process_material = SubResource("ParticleProcessMaterial_u2d4l")
+draw_passes = 4
+draw_pass_1 = SubResource("SphereMesh_n048l")
+draw_pass_2 = null
+draw_pass_3 = null
+draw_pass_4 = null
+
+[node name="GPUParticles3D8" type="GPUParticles3D" parent="enemy_saliva" unique_id=2004687549]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.545225, -0.34733093, -0.07550576)
+gi_mode = 2
+amount = 1000
+lifetime = 2.5599999999999996
+interp_to_end = 0.1
+speed_scale = 0.15
+explosiveness = 0.12
+fixed_fps = 20
+process_material = SubResource("ParticleProcessMaterial_u2d4l")
+draw_passes = 4
+draw_pass_1 = SubResource("SphereMesh_n048l")
+draw_pass_2 = null
+draw_pass_3 = null
+draw_pass_4 = null
+
+[node name="GPUParticles3D9" type="GPUParticles3D" parent="enemy_saliva" unique_id=554870874]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36733806, -0.34733093, 0.022837758)
+gi_mode = 2
+amount = 1000
+lifetime = 2.5599999999999996
+interp_to_end = 0.1
+speed_scale = 0.15
+explosiveness = 0.12
+fixed_fps = 20
+process_material = SubResource("ParticleProcessMaterial_u2d4l")
+draw_passes = 4
+draw_pass_1 = SubResource("SphereMesh_n048l")
+draw_pass_2 = null
+draw_pass_3 = null
+draw_pass_4 = null
+
+[node name="GPUParticles3D10" type="GPUParticles3D" parent="enemy_saliva" unique_id=511612821]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.24837863, -0.34733093, -0.099309474)
+gi_mode = 2
+amount = 1000
+lifetime = 2.5599999999999996
+interp_to_end = 0.1
+speed_scale = 0.15
+explosiveness = 0.12
+fixed_fps = 20
+process_material = SubResource("ParticleProcessMaterial_u2d4l")
+draw_passes = 4
+draw_pass_1 = SubResource("SphereMesh_n048l")
+draw_pass_2 = null
+draw_pass_3 = null
+draw_pass_4 = null
+
+[node name="GPUParticles3D11" type="GPUParticles3D" parent="enemy_saliva" unique_id=749154601]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36733806, -0.34733093, -0.130701)
+gi_mode = 2
+amount = 1000
+lifetime = 2.5599999999999996
+interp_to_end = 0.1
+speed_scale = 0.15
+explosiveness = 0.12
+fixed_fps = 20
+process_material = SubResource("ParticleProcessMaterial_u2d4l")
+draw_passes = 4
+draw_pass_1 = SubResource("SphereMesh_n048l")
+draw_pass_2 = null
+draw_pass_3 = null
+draw_pass_4 = null
+
+[node name="GPUParticles3D12" type="GPUParticles3D" parent="enemy_saliva" unique_id=1390403250]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.25135458, -0.34733093, -0.22835454)
+gi_mode = 2
+amount = 1000
+lifetime = 2.5599999999999996
+interp_to_end = 0.1
+speed_scale = 0.15
+explosiveness = 0.12
+fixed_fps = 20
+process_material = SubResource("ParticleProcessMaterial_u2d4l")
+draw_passes = 4
+draw_pass_1 = SubResource("SphereMesh_n048l")
+draw_pass_2 = null
+draw_pass_3 = null
+draw_pass_4 = null
+
+[node name="GPUParticles3D13" type="GPUParticles3D" parent="enemy_saliva" unique_id=703652762]
+transform = Transform3D(0.9316592, 0, 0.36333326, 0, 1, 0, -0.36333326, 0, 0.9316592, -0.21512043, -0.34733093, -0.5153826)
+gi_mode = 2
+amount = 1000
+lifetime = 2.5599999999999996
+interp_to_end = 0.1
+speed_scale = 0.15
+explosiveness = 0.12
+fixed_fps = 20
+process_material = SubResource("ParticleProcessMaterial_u2d4l")
+draw_passes = 4
+draw_pass_1 = SubResource("SphereMesh_n048l")
+draw_pass_2 = null
+draw_pass_3 = null
+draw_pass_4 = null
+
+[node name="GPUParticles3D14" type="GPUParticles3D" parent="enemy_saliva" unique_id=824719311]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1531316, -0.34733093, -0.21933302)
+gi_mode = 2
+amount = 1000
+lifetime = 2.5599999999999996
+interp_to_end = 0.1
+speed_scale = 0.15
+explosiveness = 0.12
+fixed_fps = 20
+process_material = SubResource("ParticleProcessMaterial_u2d4l")
+draw_passes = 4
+draw_pass_1 = SubResource("SphereMesh_n048l")
+draw_pass_2 = null
+draw_pass_3 = null
+draw_pass_4 = null
+
+[node name="GPUParticles3D5" type="GPUParticles3D" parent="enemy_saliva" unique_id=1967595717]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.545225, -0.34733093, -0.49416208)
+gi_mode = 2
+amount = 1000
+lifetime = 2.5599999999999996
+interp_to_end = 0.1
+speed_scale = 0.15
+explosiveness = 0.12
+fixed_fps = 20
+process_material = SubResource("ParticleProcessMaterial_u2d4l")
+draw_passes = 4
+draw_pass_1 = SubResource("SphereMesh_n048l")
+draw_pass_2 = null
+draw_pass_3 = null
+draw_pass_4 = null
+
+[node name="GPUParticles3D6" type="GPUParticles3D" parent="enemy_saliva" unique_id=24136988]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.37080467, -0.34733093, -0.4925345)
+gi_mode = 2
+amount = 1000
+lifetime = 2.5599999999999996
+interp_to_end = 0.1
+speed_scale = 0.15
+explosiveness = 0.12
+fixed_fps = 20
+process_material = SubResource("ParticleProcessMaterial_u2d4l")
+draw_passes = 4
+draw_pass_1 = SubResource("SphereMesh_n048l")
+draw_pass_2 = null
+draw_pass_3 = null
+draw_pass_4 = null
+
+[node name="GPUParticles3D2" type="GPUParticles3D" parent="enemy_saliva" unique_id=667682218]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34771168, -0.3105365, -0.35840362)
+gi_mode = 2
+amount = 1000
+lifetime = 2.5599999999999996
+interp_to_end = 0.1
+speed_scale = 0.15
+explosiveness = 0.12
+fixed_fps = 20
+process_material = SubResource("ParticleProcessMaterial_u2d4l")
+draw_passes = 4
+draw_pass_1 = SubResource("SphereMesh_n048l")
+draw_pass_2 = null
+draw_pass_3 = null
+draw_pass_4 = null
+
+[node name="GPUParticles3D7" type="GPUParticles3D" parent="enemy_saliva" unique_id=1005659100]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34771168, -0.3105365, -0.35840362)
+gi_mode = 2
+amount = 1000
+lifetime = 2.5599999999999996
+interp_to_end = 0.1
+speed_scale = 0.15
+explosiveness = 0.12
+fixed_fps = 20
+process_material = SubResource("ParticleProcessMaterial_u2d4l")
+draw_passes = 4
+draw_pass_1 = SubResource("SphereMesh_n048l")
+draw_pass_2 = null
+draw_pass_3 = null
+draw_pass_4 = null
+
+[editable path="Pumpkin_slime"]
+[editable path="enemy_saliva"]

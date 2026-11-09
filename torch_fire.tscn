@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://ck1owlgluhrbr"]
+
+[ext_resource type="PackedScene" uid="uid://dy4fdkjo4dn4b" path="res://Scene/torch_fire (1).tscn" id="1_lhefr"]
+[ext_resource type="PackedScene" uid="uid://7dqkaecee8sf" path="res://Scene/main_game.tscn" id="2_gwgem"]
+
+[node name="Node3D" type="Node3D" unique_id=1337904121]
+
+[node name="torch_fire" parent="." unique_id=1039058717 instance=ExtResource("1_lhefr")]
+
+[node name="Main_Game" parent="." unique_id=112116073 instance=ExtResource("2_gwgem")]

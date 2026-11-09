@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://cuahow71efw5f"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_u2d4l"]
+inherit_velocity_ratio = 0.65
+gravity = Vector3(0, -20, 0)
+scale_min = 0.19999999
+scale_max = 0.19999999
+scale_over_velocity_min = 663.26996
+scale_over_velocity_max = 663.26996
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jrx5g"]
+shading_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.36078432, 0.5411765, 0.09019608, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_n048l"]
+material = SubResource("StandardMaterial3D_jrx5g")
+
+[node name="enemy_saliva" type="Node3D" unique_id=1374544642]
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="." unique_id=1743689533]
+emitting = false
+amount = 20
+lifetime = 2.5599999999999996
+interp_to_end = 0.1
+speed_scale = 0.15
+explosiveness = 0.32
+process_material = SubResource("ParticleProcessMaterial_u2d4l")
+draw_pass_1 = SubResource("SphereMesh_n048l")

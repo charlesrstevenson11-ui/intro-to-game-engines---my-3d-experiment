@@ -1,0 +1,188 @@
+[gd_scene format=3 uid="uid://4bycj4m0a82w"]
+
+[ext_resource type="Script" uid="uid://bed65ty0wcau" path="res://Scene/gate.gd" id="1_kjo0i"]
+[ext_resource type="Texture2D" uid="uid://c5o1twu8k3lbn" path="res://addons/textures/rustic_stone_wall_02_disp_4k.png" id="2_osypt"]
+[ext_resource type="Texture2D" uid="uid://ivkof1748ub5" path="res://Assets/textures/brass_vase_03_diff_4k.jpg" id="3_6c8jw"]
+[ext_resource type="Texture2D" uid="uid://cyh5b306lmdan" path="res://Assets/textures/rustic_stone_wall_02_disp_4k.png" id="3_isuq6"]
+[ext_resource type="Texture2D" uid="uid://bkjxl00xvv15q" path="res://Assets/textures/brass_vase_03_rough_4k.exr" id="5_evvfm"]
+[ext_resource type="Texture2D" uid="uid://c0fly127yexki" path="res://Assets/textures/brass_vase_03_metal_4k.exr" id="6_h1hbo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_n048l"]
+size = Vector3(2.6000001, 3.4, 3.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_evvfm"]
+albedo_texture = ExtResource("2_osypt")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yjc5e"]
+albedo_texture = ExtResource("3_isuq6")
+uv1_triplanar = true
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_u2d4l"]
+size = Vector3(1.4828125, 2.9571655, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_osypt"]
+albedo_texture = ExtResource("3_6c8jw")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lmpt4"]
+albedo_texture = ExtResource("5_evvfm")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6c8jw"]
+albedo_texture = ExtResource("6_h1hbo")
+uv1_triplanar = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_d81md"]
+albedo_texture = ExtResource("5_evvfm")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w872a"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3p20p"]
+albedo_texture = ExtResource("5_evvfm")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_isuq6"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1omf8"]
+albedo_texture = ExtResource("5_evvfm")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_66joy"]
+
+[sub_resource type="Animation" id="Animation_yfmrh"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Gate_Mesh:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_morqf"]
+resource_name = "open"
+length = 2.0666666
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Gate_Mesh:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 1.7223194, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_kjo0i"]
+_data = {
+&"RESET": SubResource("Animation_yfmrh"),
+&"open": SubResource("Animation_morqf")
+}
+
+[node name="Gate" type="Node3D" unique_id=1011121522]
+script = ExtResource("1_kjo0i")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=555852261]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1084082371]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.19999993, 1.1, -0.25)
+shape = SubResource("BoxShape3D_n048l")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=425586115]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15000004, 2.291236, -0.5626465)
+material_override = SubResource("StandardMaterial3D_evvfm")
+size = Vector3(1.3000001, 0.46727294, 0.525293)
+material = SubResource("StandardMaterial3D_yjc5e")
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="CSGBox3D" unique_id=977222389]
+transform = Transform3D(2.504219, 0, 0, 0, 1.2006825, 0, 0, 0, 2.3485947, -0.48741516, -0.008267164, 0)
+operation = 2
+radius = 0.06201172
+height = 0.41192627
+
+[node name="CSGCylinder3D2" type="CSGCylinder3D" parent="CSGBox3D" unique_id=1357540117]
+transform = Transform3D(2.504219, 0, 0, 0, 1.2006825, 0, 0, 0, 2.3485947, -0.18044949, -0.008267164, 0)
+operation = 2
+radius = 0.06201172
+height = 0.41192627
+
+[node name="CSGCylinder3D3" type="CSGCylinder3D" parent="CSGBox3D" unique_id=458749869]
+transform = Transform3D(2.504219, 0, 0, 0, 1.2006825, 0, 0, 0, 2.3485947, 0.13449523, -0.008267164, 0)
+operation = 2
+radius = 0.06201172
+height = 0.41192627
+
+[node name="CSGCylinder3D4" type="CSGCylinder3D" parent="CSGBox3D" unique_id=1000983088]
+transform = Transform3D(2.504219, 0, 0, 0, 1.2006825, 0, 0, 0, 2.3485947, 0.4519263, -0.008267164, -0.006934643)
+extra_cull_margin = 4096.0
+operation = 2
+radius = 0.06201172
+height = 0.41192627
+
+[node name="Gate_Mesh" type="Node3D" parent="." unique_id=1600617982]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Gate_Mesh" unique_id=1903160795]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Gate_Mesh/StaticBody3D" unique_id=1520395216]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.28825337, 1.2449278, -0.5154476)
+shape = SubResource("BoxShape3D_u2d4l")
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="Gate_Mesh" unique_id=84770916]
+transform = Transform3D(2.504219, 0, 0, 0, 1.2006825, 0, 0, 0, 2.3485947, 0.6019263, 1.4054497, -0.5783588)
+radius = 0.052734375
+material = SubResource("StandardMaterial3D_osypt")
+
+[node name="CSGCylinder3D2" type="CSGCylinder3D" parent="Gate_Mesh" unique_id=1049913055]
+transform = Transform3D(2.504219, 0, 0, 0, 1.2006825, 0, 0, 0, 2.3485947, 0.27599227, 1.4054497, -0.5783588)
+radius = 0.052734375
+material = SubResource("StandardMaterial3D_osypt")
+
+[node name="CSGCylinder3D3" type="CSGCylinder3D" parent="Gate_Mesh" unique_id=353823605]
+transform = Transform3D(2.504219, 0, 0, 0, 1.2006825, 0, 0, 0, 2.3485947, -0.02941966, 1.4054497, -0.5783588)
+radius = 0.052734375
+material = SubResource("StandardMaterial3D_osypt")
+
+[node name="CSGCylinder3D4" type="CSGCylinder3D" parent="Gate_Mesh" unique_id=1926146071]
+transform = Transform3D(2.504219, 0, 0, 0, 1.2006825, 0, 0, 0, 2.3485947, -0.3316151, 1.4054496, -0.5783588)
+radius = 0.052734375
+material = SubResource("StandardMaterial3D_osypt")
+
+[node name="CSGPolygon3D" type="CSGPolygon3D" parent="Gate_Mesh" unique_id=320937910]
+transform = Transform3D(0.35683525, 0, 0, 0, 0.2374397, 0, 0, 0, 0.32481006, -0.5636213, 0.080631375, -0.43666756)
+material_override = SubResource("StandardMaterial3D_lmpt4")
+polygon = PackedVector2Array(0.6708592, -1.0385505, 0.17801356, 0.5879916, 1.1068532, 0.59353054, 0.9801215, -0.04017067)
+depth = 0.84
+smooth_faces = true
+material = SubResource("StandardMaterial3D_6c8jw")
+
+[node name="CSGPolygon3D2" type="CSGPolygon3D" parent="Gate_Mesh" unique_id=1419866899]
+transform = Transform3D(0.35683525, 0, 0, 0, 0.2374397, 0, 0, 0, 0.32481006, -0.27379364, 0.080631375, -0.43666756)
+material_override = SubResource("StandardMaterial3D_d81md")
+polygon = PackedVector2Array(0.6708592, -1.0385505, 0.17801356, 0.5879916, 1.1068532, 0.59353054, 0.9884544, 0.008293986)
+depth = 0.84
+smooth_faces = true
+material = SubResource("StandardMaterial3D_w872a")
+
+[node name="CSGPolygon3D3" type="CSGPolygon3D" parent="Gate_Mesh" unique_id=150764746]
+transform = Transform3D(0.35683525, 0, 0, 0, 0.2374397, 0, 0, 0, 0.32481006, 0.040629685, 0.080631375, -0.43666756)
+material_override = SubResource("StandardMaterial3D_3p20p")
+polygon = PackedVector2Array(0.6708592, -1.0385505, 0.17801356, 0.5879916, 1.1068532, 0.59353054, 0.9884544, 0.008293986)
+depth = 0.84
+smooth_faces = true
+material = SubResource("StandardMaterial3D_isuq6")
+
+[node name="CSGPolygon3D4" type="CSGPolygon3D" parent="Gate_Mesh" unique_id=1399009456]
+transform = Transform3D(0.35683525, 0, 0, 0, 0.2374397, 0, 0, 0, 0.32481006, 0.35457212, 0.080631375, -0.43666756)
+material_override = SubResource("StandardMaterial3D_1omf8")
+polygon = PackedVector2Array(0.6708592, -1.0385505, 0.17801356, 0.5879916, 1.1068532, 0.59353054, 0.9884544, 0.008293986)
+depth = 0.84
+smooth_faces = true
+material = SubResource("StandardMaterial3D_66joy")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=36512540]
+libraries/ = SubResource("AnimationLibrary_kjo0i")
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]

@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cemtlho8o3jy0"]
+
+[ext_resource type="Texture2D" uid="uid://sciyq5adq5gn" path="res://Screenshot 2026-11-08 174801.png" id="1_2vdsq"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1gysy"]
+transparency = 1
+albedo_texture = ExtResource("1_2vdsq")
+billboard_mode = 1
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_4dv3d"]
+emission_shape = 3
+emission_box_extents = Vector3(150, 5, 150)
+initial_velocity_min = 1.0
+initial_velocity_max = 1.0
+gravity = Vector3(0, 0, 0)
+
+[sub_resource type="QuadMesh" id="QuadMesh_scx6k"]
+size = Vector2(100, 100)
+
+[node name="storm_clouds" type="Node3D" unique_id=1598552217]
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="." unique_id=1099867759]
+material_override = SubResource("StandardMaterial3D_1gysy")
+emitting = false
+amount = 50
+lifetime = 600.0
+preprocess = 30.0
+process_material = SubResource("ParticleProcessMaterial_4dv3d")
+draw_pass_1 = SubResource("QuadMesh_scx6k")

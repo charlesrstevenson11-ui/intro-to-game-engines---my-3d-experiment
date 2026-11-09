@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://b4reyygvwv2qj"]
+
+[ext_resource type="Texture2D" uid="uid://duf2u0nbsfnfv" path="res://Assets/textures/rustic_stone_wall_02_rough_4k.exr" id="1_cum4x"]
+[ext_resource type="PackedScene" uid="uid://tbplssvyxbod" path="res://addons/brackeys_3d_game_assets/dungeon_assets/props/torch_mounted.glb" id="2_biw2j"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hjcmh"]
+albedo_texture = ExtResource("1_cum4x")
+uv1_triplanar = true
+uv1_triplanar_sharpness = 3.1383383
+
+[node name="Castle Gate" type="Node3D" unique_id=498664988]
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=1955447327]
+transform = Transform3D(-0.5666694, 0, 3.7330105, 0, 4.9997835, 0, -9.465847, 0, -0.2234753, 68.574615, 97.677155, 51.710503)
+use_collision = true
+size = Vector3(2.3114014, 9.137299, 43.771194)
+material = SubResource("StandardMaterial3D_hjcmh")
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="CSGBox3D3" unique_id=1181956584]
+transform = Transform3D(2.0114837, 0, -4.4703484e-08, 0, 2.6153142, 0, -5.9604645e-08, 0, 7.8522325, -0.35606384, -1.9567566, 0.12403679)
+operation = 2
+use_collision = true
+radius = 1.3393555
+height = 2.6461792
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="." unique_id=1608234440]
+transform = Transform3D(-0.5666694, 0, 3.7330105, 0, 4.9997835, 0, -9.465847, 0, -0.2234753, 24.238834, 111.82462, 73.80441)
+use_collision = true
+size = Vector3(2.3114014, 14.796532, 6.0975113)
+material = SubResource("StandardMaterial3D_hjcmh")
+
+[node name="torch_mounted3" parent="CSGBox3D4" unique_id=250042032 instance=ExtResource("2_biw2j")]
+transform = Transform3D(-0.05196781, 0, -1.0036206, 0, 2.873576, 0, 2.3155823, 0, -0.022523671, -1.1445293, 3.1922455, -0.2684059)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="." unique_id=71247965]
+transform = Transform3D(-0.5666694, 0, 3.7330105, 0, 4.9997835, 0, -9.465847, 0, -0.2234753, 116.01254, 111.82462, 69.24409)
+use_collision = true
+size = Vector3(2.3114014, 14.796532, 6.0975113)
+material = SubResource("StandardMaterial3D_hjcmh")
+
+[node name="torch_mounted2" parent="CSGBox3D5" unique_id=1691999416 instance=ExtResource("2_biw2j")]
+transform = Transform3D(-0.05196781, 0, -1.0036206, 0, 2.873576, 0, 2.3155823, 0, -0.02252382, -1.1415558, 2.8963928, 0.15585136)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1077638]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.56032, 137.11504, 89.91314)
+light_color = Color(1, 0.7882353, 0.09803922, 1)
+light_energy = 3.316
+light_indirect_energy = 1.737
+light_volumetric_fog_energy = 2.579
+light_size = 1.0
+omni_range = 52.360397
+omni_attenuation = 0.383
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="." unique_id=1935242030]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117.31595, 136.12894, 83.16026)
+light_color = Color(1, 0.7882353, 0.09803922, 1)
+light_energy = 3.316
+light_indirect_energy = 1.737
+light_volumetric_fog_energy = 2.579
+light_size = 1.0
+omni_range = 29.840837
+omni_attenuation = 0.383

@@ -1,0 +1,550 @@
+[gd_scene format=3 uid="uid://b3ogotsuiuk42"]
+
+[ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://addons/proto_controller/proto_controller.tscn" id="1_a202f"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_a202f"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_noarx"]
+sky_material = SubResource("ProceduralSkyMaterial_a202f")
+
+[sub_resource type="Environment" id="Environment_a0tk4"]
+background_mode = 2
+sky = SubResource("Sky_noarx")
+glow_enabled = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i5arm"]
+albedo_color = Color(0.88235295, 0.79607844, 0.20392157, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wc5p8"]
+albedo_color = Color(0.3372549, 0.92941177, 0.2784314, 1)
+
+[node name="Main_Game" type="Node3D" unique_id=112116073]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=867740668]
+environment = SubResource("Environment_a0tk4")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=317885356]
+transform = Transform3D(-0.8964864, 0.38058043, -0.22687145, 0, 0.5120428, 0.8589599, 0.44307125, 0.7700459, -0.45903942, 0, 0, 0)
+shadow_enabled = true
+
+[node name="ProtoController" parent="." unique_id=1989293600 instance=ExtResource("1_a202f")]
+transform = Transform3D(-0.1736482, 0, -0.9848077, 0, 1, 0, 0.9848077, 0, -0.1736482, -57.9, 0.3, 7.600003)
+
+[node name="Pumkin_Tower_Fortress" type="CSGCombiner3D" parent="." unique_id=855386381]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.9999998, -5.364418e-06, 3.8146973e-06, -2.861023e-06)
+use_collision = true
+
+[node name="Outer_Perimeter_Walls" type="Node3D" parent="Pumkin_Tower_Fortress" unique_id=2025735571]
+transform = Transform3D(0.7, 0, 0, 0, 1, 0, 0, 0, 0.9000002, 30.102547, 5.9701815, -47.12864)
+
+[node name="LSWMID" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=648400985]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18570709, 0, 0)
+use_collision = true
+size = Vector3(42.3, 12.5, 3.1000001)
+
+[node name="LSWMID5" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=767179793]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 132.7778)
+use_collision = true
+size = Vector3(42.3, 12.5, 3.1000001)
+
+[node name="LSWMID8" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=680080312]
+transform = Transform3D(4.2574747e-08, 0, 1, 0, 1, 0, -1, 0, 3.3113693e-08, 76.14285, 0, 57.44447)
+use_collision = true
+size = Vector3(42.3, 12.5, 3.1000001)
+
+[node name="LSWMID2" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=1338660162]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -43.292854, 0, -0.11110687)
+use_collision = true
+size = Vector3(30.4, 12.5, 3.1000001)
+
+[node name="LSWMID10" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=257181931]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.3711392e-08, -65.86429, 0, 20.000004)
+use_collision = true
+size = Vector3(30.4, 12.5, 3.1000001)
+
+[node name="LSWMID4" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=1384822787]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -43.478565, 0, 132.66669)
+use_collision = true
+size = Vector3(30.4, 12.5, 3.1000001)
+
+[node name="LSWMID9" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=1394977677]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.3711392e-08, 76.2357, 0, 13.777817)
+use_collision = true
+size = Vector3(30.4, 12.5, 3.1000001)
+
+[node name="LSWMID3" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=290030466]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48.35001, 0, -7.6293945e-06)
+use_collision = true
+size = Vector3(41.2, 12.5, 3.1000001)
+
+[node name="LSWMID6" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=252830546]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48.35001, 0, 132.88889)
+use_collision = true
+size = Vector3(41.2, 12.5, 3.1000001)
+
+[node name="LSWMID7" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=1419674319]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.3711392e-08, 75.92143, 0, 106.77781)
+use_collision = true
+size = Vector3(41.2, 12.5, 3.1000001)
+
+[node name="LSWMID12" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=861230634]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.3711392e-08, -66.50716, 0, 106.77781)
+use_collision = true
+size = Vector3(41.2, 12.5, 3.1000001)
+
+[node name="BackLPillar" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=1601582270]
+transform = Transform3D(-8.5149495e-08, 0, -1.2857143, 0, 1, 0, 0.77777785, 0, -6.6227386e-08, 76.63135, 1.4000001, 0.2867012)
+use_collision = true
+size = Vector3(15.5, 15.1, 13.1)
+
+[node name="BackLPillar2" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=2019829620]
+transform = Transform3D(-8.5149495e-08, 0, -1.2857143, 0, 1, 0, 0.77777785, 0, -6.6227386e-08, 76.63135, 1.4000001, 132.9534)
+use_collision = true
+size = Vector3(15.5, 15.1, 13.1)
+
+[node name="FrontLPillar" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=232306449]
+transform = Transform3D(-8.5149495e-08, 0, -1.2857143, 0, 1, 0, 0.77777785, 0, -6.6227386e-08, -65.61153, 1.4000001, 0.2867012)
+use_collision = true
+size = Vector3(15.5, 15.1, 13.1)
+
+[node name="FrontLPillar3" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=1104775207]
+transform = Transform3D(-8.5149495e-08, 0, -1.2857143, 0, 1, 0, 0.77777785, 0, -6.6227386e-08, -65.818695, 9.799998, 0.13114548)
+use_collision = true
+size = Vector3(10.900001, 2.1000001, 10)
+
+[node name="FrontLPillar7" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=1721878755]
+transform = Transform3D(-8.5149495e-08, 0, -1.2857143, 0, 1, 0, 0.77777785, 0, -6.6227386e-08, -65.79724, 1.4000001, 40.39782)
+use_collision = true
+size = Vector3(15.5, 15.1, 13.1)
+
+[node name="FrontLPillar8" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=962945972]
+transform = Transform3D(-8.5149495e-08, 0, -1.2857143, 0, 1, 0, 0.77777785, 0, -6.6227386e-08, -66.00441, 9.799998, 40.242268)
+use_collision = true
+size = Vector3(10.900001, 2.1000001, 10)
+
+[node name="FrontLPillar16" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=1419240045]
+transform = Transform3D(-3.2186506e-08, 0, -0.5657143, 0, 1.0560001, 0, 0.294, 0, -2.9140054e-08, -24.24098, 1.6647978, 0.2148819)
+use_collision = true
+size = Vector3(18, 15.1, 13.1)
+
+[node name="FrontLPillar17" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=1611931779]
+transform = Transform3D(-3.2186506e-08, 0, -0.5657143, 0, 1.0560001, 0, 0.294, 0, -2.9140054e-08, -24.332151, 10.535195, 0.17077637)
+use_collision = true
+size = Vector3(13.3, 2.1000001, 10)
+
+[node name="FrontLPillar18" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=43040031]
+transform = Transform3D(-3.2186506e-08, 0, -0.5657143, 0, 1.0560001, 0, 0.294, 0, -2.9140054e-08, 25.00188, 1.6647978, 0.2148819)
+use_collision = true
+size = Vector3(18, 15.1, 13.1)
+
+[node name="FrontLPillar19" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=2142761120]
+transform = Transform3D(-3.2186506e-08, 0, -0.5657143, 0, 1.0560001, 0, 0.294, 0, -2.9140054e-08, 25.096416, 10.535195, 0.17077637)
+use_collision = true
+size = Vector3(13.3, 2.1000001, 10)
+
+[node name="FrontLPillar24" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=1817602641]
+transform = Transform3D(-3.2186506e-08, 0, -0.68451434, 0, 1.0560001, 0, 0.294, 0, -3.525947e-08, 23.725712, 1.6647978, 132.77048)
+use_collision = true
+size = Vector3(18, 15.1, 13.1)
+
+[node name="FrontLPillar25" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=1055686942]
+transform = Transform3D(-3.2186506e-08, 0, -0.68451434, 0, 1.0560001, 0, 0.294, 0, -3.525947e-08, 23.615414, 10.535195, 132.72635)
+use_collision = true
+size = Vector3(13.3, 2.1000001, 10)
+
+[node name="FrontLPillar26" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=1481742524]
+transform = Transform3D(-3.2186506e-08, 0, -0.68451434, 0, 1.0560001, 0, 0.294, 0, -3.525947e-08, -24.417143, 1.6647978, 132.77048)
+use_collision = true
+size = Vector3(18, 15.1, 13.1)
+
+[node name="FrontLPillar27" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=1184961846]
+transform = Transform3D(-3.2186506e-08, 0, -0.68451434, 0, 1.0560001, 0, 0.294, 0, -3.525947e-08, -24.527449, 10.535195, 132.72635)
+use_collision = true
+size = Vector3(13.3, 2.1000001, 10)
+
+[node name="FrontLPillar20" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=1261979983]
+transform = Transform3D(-5.1498407e-08, 0, -0.56571424, 0, 1.0560001, 0, 0.47039998, 0, -2.9140054e-08, 76.430435, 1.6647978, 32.228123)
+use_collision = true
+size = Vector3(18, 15.1, 13.1)
+
+[node name="FrontLPillar21" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=917332038]
+transform = Transform3D(-5.1498407e-08, 0, -0.56571424, 0, 1.0560001, 0, 0.47039998, 0, -2.9140054e-08, 76.339264, 10.535195, 32.157547)
+use_collision = true
+size = Vector3(13.3, 2.1000001, 10)
+
+[node name="FrontLPillar22" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=1614251387]
+transform = Transform3D(-5.1498407e-08, 0, -0.56571424, 0, 1.0560001, 0, 0.47039998, 0, -2.9140054e-08, 75.85901, 1.6647978, 82.561455)
+use_collision = true
+size = Vector3(18, 15.1, 13.1)
+
+[node name="FrontLPillar23" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=561867437]
+transform = Transform3D(-5.1498407e-08, 0, -0.56571424, 0, 1.0560001, 0, 0.47039998, 0, -2.9140054e-08, 75.76782, 10.535195, 82.49088)
+use_collision = true
+size = Vector3(13.3, 2.1000001, 10)
+
+[node name="FrontLPillar9" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=436663348]
+transform = Transform3D(-8.5149495e-08, 0, -1.2857143, 0, 1, 0, 0.77777785, 0, -6.6227386e-08, -65.79724, 1.4000001, 81.28671)
+use_collision = true
+size = Vector3(15.5, 15.1, 13.1)
+
+[node name="FrontLPillar10" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=1977245154]
+transform = Transform3D(-8.5149495e-08, 0, -1.2857143, 0, 1, 0, 0.77777785, 0, -6.6227386e-08, -66.00441, 9.799998, 81.13116)
+use_collision = true
+size = Vector3(10.900001, 2.1000001, 10)
+
+[node name="FrontLPillar6" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=952245569]
+transform = Transform3D(-8.5149495e-08, 0, -1.2857143, 0, 1, 0, 0.77777785, 0, -6.6227386e-08, 76.709885, 9.799998, 133.02005)
+use_collision = true
+size = Vector3(10.900001, 2.1000001, 10)
+
+[node name="FrontLPillar5" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=320738800]
+transform = Transform3D(-8.5149495e-08, 0, -1.2857143, 0, 1, 0, 0.77777785, 0, -6.6227386e-08, 76.85274, 9.799998, 0.24225616)
+use_collision = true
+size = Vector3(10.900001, 2.1000001, 10)
+
+[node name="FrontLPillar4" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=1577588763]
+transform = Transform3D(-8.5149495e-08, 0, -1.2857143, 0, 1, 0, 0.77777785, 0, -6.6227386e-08, -65.86156, 9.799998, 133.24228)
+use_collision = true
+size = Vector3(10.900001, 2.1000001, 10)
+
+[node name="FrontLPillar2" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Outer_Perimeter_Walls" unique_id=1231334080]
+transform = Transform3D(-8.5149495e-08, 0, -1.2857143, 0, 1, 0, 0.77777785, 0, -6.6227386e-08, -65.940094, 1.4000001, 133.06448)
+use_collision = true
+size = Vector3(15.5, 15.1, 13.1)
+
+[node name="Main_Gate" type="Node3D" parent="Pumkin_Tower_Fortress" unique_id=20773932]
+transform = Transform3D(0.7, 0, 0, 0, 1, 0, 0, 0, 0.9000002, -17.172466, 3.2701817, 7.211396)
+
+[node name="Front_Gate" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Main_Gate" unique_id=1525899436]
+use_collision = true
+size = Vector3(11.8, 7.3, 51.7)
+
+[node name="LSWMID17" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Main_Gate/Front_Gate" unique_id=148981559]
+transform = Transform3D(1, 0, 0, 0, 1.3, 0, 0, 0, 1.0000188, 1.5999985, -1.0500002, 0.39999962)
+operation = 2
+use_collision = true
+size = Vector3(15.2, 4, 8.5)
+
+[node name="LSWMID15" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Main_Gate" unique_id=1753149883]
+transform = Transform3D(1, 0, 0, 0, 1.3, 0, 0, 0, 1, -0.3928566, -1.02, -3.2055545)
+use_collision = true
+size = Vector3(16.9, 4.2000003, 2.4)
+
+[node name="LSWMID16" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Main_Gate" unique_id=828309100]
+transform = Transform3D(1, 0, 0, 0, 1.3, 0, 0, 0, 1, -0.3928566, -1.02, 3.6833344)
+use_collision = true
+size = Vector3(16.9, 4.2000003, 2.4)
+
+[node name="LSWMID13" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Main_Gate" unique_id=1385589990]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.16428, 5.2, 0.45001984)
+use_collision = true
+size = Vector3(8.900001, 4.1, 28.6)
+
+[node name="LSWMID14" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Main_Gate" unique_id=1852534269]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3714008, 10.05, 0.60004807)
+use_collision = true
+size = Vector3(4.2000003, 7.2000003, 15.3)
+
+[node name="FrontLPillar11" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Main_Gate" unique_id=189950701]
+transform = Transform3D(-5.1089692e-08, 0, -0.5142857, 0, 0.88000005, 0, 0.46666664, 0, -2.6490955e-08, 2.390627, 10.903997, -10.816642)
+use_collision = true
+size = Vector3(18, 15.1, 13.1)
+
+[node name="FrontLPillar12" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Main_Gate" unique_id=399715292]
+transform = Transform3D(-5.1089692e-08, 0, -0.5142857, 0, 0.88000005, 0, 0.46666664, 0, -2.6490955e-08, 2.3077507, 18.295996, -10.8866415)
+use_collision = true
+size = Vector3(13.3, 2.1000001, 10)
+
+[node name="FrontLPillar13" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Main_Gate" unique_id=1938633793]
+transform = Transform3D(-5.1089692e-08, 0, -0.5142857, 0, 0.88000005, 0, 0.46666664, 0, -2.6490955e-08, 2.390627, 10.903997, 11.405577)
+use_collision = true
+size = Vector3(18, 15.1, 13.1)
+
+[node name="FrontLPillar14" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Main_Gate" unique_id=1047715240]
+transform = Transform3D(-5.1089692e-08, 0, -0.5142857, 0, 0.88000005, 0, 0.46666664, 0, -2.6490955e-08, 2.3077507, 18.295996, 11.335581)
+use_collision = true
+size = Vector3(13.3, 2.1000001, 10)
+
+[node name="LSWallLayout" type="Node3D" parent="Pumkin_Tower_Fortress" unique_id=830123551]
+transform = Transform3D(0.7, 0, 0, 0, 1, 0, 0, 0, 0.9000002, 63.94755, 5.9701815, -47.128647)
+
+[node name="FrontLPillar15" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout" unique_id=105064514]
+transform = Transform3D(-8.5149495e-08, 0, -1.2857143, 0, 1, 0, 0.77777785, 0, -6.6227386e-08, -87.36869, 0.5999999, 22.747831)
+use_collision = true
+size = Vector3(10.400001, 15.1, 7.2000003)
+
+[node name="FrontLPillar28" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout" unique_id=1073390972]
+transform = Transform3D(-8.5149495e-08, 0, -1.2857143, 0, 1, 0, 0.77777785, 0, -6.6227386e-08, -86.27583, -2.4500003, 104.20897)
+use_collision = true
+size = Vector3(11.3, 9, 8.900001)
+
+[node name="FrontLPillar29" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout" unique_id=558677653]
+transform = Transform3D(-8.5149495e-08, 0, -1.2857143, 0, 1, 0, 0.77777785, 0, -6.6227386e-08, -68.27584, -2.4500003, 117.32008)
+use_collision = true
+size = Vector3(11.3, 9, 8.900001)
+
+[node name="FrontLPillar30" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout" unique_id=1755185641]
+transform = Transform3D(-8.5149495e-08, 0, -1.2857143, 0, 1, 0, 0.77777785, 0, -6.6227386e-08, -68.27584, -2.4500003, 90.32008)
+use_collision = true
+size = Vector3(11.3, 9, 8.900001)
+
+[node name="FrontLPillar31" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout" unique_id=1230715845]
+transform = Transform3D(-8.5149495e-08, 0, -1.2857143, 0, 1, 0, 0.77777785, 0, -6.6227386e-08, -68.27584, -2.4500003, 104.32008)
+use_collision = true
+size = Vector3(11.3, 9, 8.900001)
+
+[node name="FrontLPillar36" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout" unique_id=661332995]
+transform = Transform3D(-8.5149495e-08, 0, -1.2857143, 0, 1, 0, 0.77777785, 0, -6.6227386e-08, -51.704414, -2.4500003, 104.32008)
+use_collision = true
+size = Vector3(11.3, 9, 8.900001)
+
+[node name="FrontLPillar34" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout" unique_id=1313262795]
+transform = Transform3D(-1.2552738e-07, 0, -1.1294485, 0, 3.8438401, 0, 1.1466001, 0, -5.8180976e-08, -26.669205, 22.955875, 26.945581)
+use_collision = true
+size = Vector3(18, 15.1, 52.2)
+
+[node name="FrontLPillar36" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout/FrontLPillar34" unique_id=1875401464]
+transform = Transform3D(0.19999997, 0, -2.3092639e-14, 0, 1.1, 0, -1.7763568e-15, 0, 0.5000001, -4.0019684, 0.2995863, -0.083236694)
+operation = 2
+use_collision = true
+size = Vector3(46.2, 14, 24)
+
+[node name="FrontLPillar37" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout/FrontLPillar34" unique_id=1414454355]
+transform = Transform3D(0.19999997, 0, -2.3092639e-14, 0, 1.1, 0, -1.7763568e-15, 0, 0.5000001, 4.899391, 0.19552374, 0.01676178)
+operation = 2
+use_collision = true
+size = Vector3(37.600002, 14, 23.6)
+
+[node name="FrontLPillar38" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout/FrontLPillar34" unique_id=462388831]
+transform = Transform3D(0.19999997, 0, -2.3092639e-14, 0, 1.1, 0, -1.7763568e-15, 0, 0.5000001, 7.3037643, 5.7493563, -6.3960495)
+operation = 2
+use_collision = true
+size = Vector3(3.1000001, 0.4, 3.4)
+
+[node name="FrontLPillar39" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout/FrontLPillar34" unique_id=2126125028]
+transform = Transform3D(0.19999997, 0, -2.3092639e-14, 0, 1.1, 0, -1.7763568e-15, 0, 0.5000001, -4.421715, 7.024123, -4.226738)
+operation = 2
+use_collision = true
+size = Vector3(3.1000001, 0.4, 13.7)
+
+[node name="FrontLPillar43" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout/FrontLPillar34" unique_id=250932595]
+transform = Transform3D(0.19999997, 0, -2.3092639e-14, 0, 1.1, 0, -1.7763568e-15, 0, 0.5000001, -4.382492, 2.3495092, -6.2017746)
+operation = 2
+use_collision = true
+size = Vector3(11.400001, 1, 1.6)
+
+[node name="FrontLPillar44" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout/FrontLPillar34" unique_id=679656220]
+transform = Transform3D(0.19999997, 0, -2.3092639e-14, 0, 1.1, 0, -1.7763568e-15, 0, 0.5000001, 3.7472992, -1.7869792, -6.2017746)
+operation = 2
+use_collision = true
+size = Vector3(12.5, 1, 1.6)
+
+[node name="FrontLPillar45" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout/FrontLPillar34" unique_id=625226874]
+transform = Transform3D(0.19999997, 0, -2.3092639e-14, 0, 1.1, 0, -1.7763568e-15, 0, 0.5000001, 0.5062332, -6.501058, 3.7983322)
+operation = 2
+use_collision = true
+size = Vector3(33.5, 1.7, 11.3)
+
+[node name="FrontLPillar46" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout/FrontLPillar34" unique_id=9719415]
+transform = Transform3D(0.19999997, 0, -2.3092639e-14, 0, 1.1, 0, -1.7763568e-15, 0, 0.5000001, 4.0762405, -7.0741067, -2.019928)
+use_collision = true
+size = Vector3(29.5, 0.8, 11.3)
+
+[node name="FrontLPillar40" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout/FrontLPillar34" unique_id=1176438776]
+transform = Transform3D(0.19999997, 0, -2.3092639e-14, 0, 1.1, 0, -1.7763568e-15, 0, 0.5000001, -3.4526672, 3.7201357, -5.8767395)
+operation = 2
+use_collision = true
+size = Vector3(3.1000001, 0.4, 7.1)
+
+[node name="FrontLPillar41" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout/FrontLPillar34" unique_id=184065847]
+transform = Transform3D(0.19999997, 0, -2.3092639e-14, 0, 1.1, 0, -1.7763568e-15, 0, 0.5000001, 7.497566, -3.3561215, -5.6267395)
+operation = 2
+use_collision = true
+size = Vector3(3.1000001, 0.4, 8.1)
+
+[node name="FrontLPillar42" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout/FrontLPillar34" unique_id=421814396]
+transform = Transform3D(0.19999997, 0, -2.3092639e-14, 0, 1.1, 0, -1.7763568e-15, 0, 0.5000001, -0.3517151, -0.5724473, -5.826744)
+operation = 2
+use_collision = true
+size = Vector3(3.1000001, 0.4, 7.3)
+
+[node name="FrontLPillar35" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout" unique_id=763563237]
+transform = Transform3D(-1.2552738e-07, 0, -1.1294485, 0, 3.8438401, 0, 1.1466, 0, -5.8178113e-08, -16.341927, 55.24411, 49.88462)
+use_collision = true
+size = Vector3(13.3, 2.1000001, 10)
+
+[node name="FrontLPillar37" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout/FrontLPillar35" unique_id=1722696060]
+transform = Transform3D(0.19999997, 0, -3.5527137e-15, 0, 1.1, 0, -1.7763568e-15, 0, 0.5000001, 0.3757472, 0.20966053, -0.85661316)
+operation = 2
+use_collision = true
+size = Vector3(13.3, 2.1000001, 10)
+
+[node name="FrontLPillar32" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout" unique_id=2114951167]
+transform = Transform3D(-2.8099336e-07, 0, -3.2528567, 0, 1, 0, 2.5666676, 0, -1.6755527e-07, -33.56022, 1.4000006, 60.687836)
+use_collision = true
+size = Vector3(15.5, 15.1, 13.1)
+
+[node name="FrontLPillar38" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout/FrontLPillar32" unique_id=1133513550]
+transform = Transform3D(0.19999859, 0, 1.0658141e-14, 0, 1.1, 0, 3.5527137e-15, 0, 0.49999988, -0.22103119, -2.358501, 2.03903)
+operation = 2
+use_collision = true
+size = Vector3(15.5, 9.5, 20.300001)
+
+[node name="FrontLPillar40" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout/FrontLPillar32" unique_id=1728800255]
+transform = Transform3D(0.19999859, 0, 1.0658141e-14, 0, 1.1, 0, 3.5527137e-15, 0, 0.49999988, -0.22103119, -2.358501, 2.03903)
+operation = 2
+use_collision = true
+size = Vector3(15.5, 9.5, 20.300001)
+
+[node name="FrontLPillar41" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout/FrontLPillar32" unique_id=613160043]
+transform = Transform3D(0.19999859, 0, 1.0658141e-14, 0, 1.1, 0, 3.5527137e-15, 0, 0.49999988, -0.22103047, 5.1414995, 0.2890339)
+use_collision = true
+size = Vector3(15.5, 9.5, 27.300001)
+
+[node name="FrontLPillar39" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout/FrontLPillar32" unique_id=1197603936]
+transform = Transform3D(-8.742205e-09, 0, 0.49999982, 0, 1.1, 0, -0.1999985, 0, -2.1855696e-08, 0.0039699078, -2.358501, 0.6775913)
+operation = 2
+use_collision = true
+size = Vector3(15.5, 9.5, 31.2)
+
+[node name="FrontLPillar33" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout" unique_id=1001309467]
+transform = Transform3D(-2.8099348e-07, 0, -2.211943, 0, 4.2, 0, 2.5666678, 0, -1.1393761e-07, 7.568184, 8.839998, -28.26995)
+use_collision = true
+size = Vector3(10.900001, 7.5, 12.5)
+
+[node name="FrontLPillar39" type="CSGBox3D" parent="Pumkin_Tower_Fortress/LSWallLayout" unique_id=1782904383]
+transform = Transform3D(-5.6198683e-08, 0, -1.1059716, 0, 4.62, 0, 0.51333356, 0, -5.6968812e-08, -17.700523, 42.222496, 60.01786)
+operation = 2
+use_collision = true
+size = Vector3(10.900001, 4, 8.1)
+
+[node name="Road_sections" type="Node3D" parent="Pumkin_Tower_Fortress" unique_id=1160642460]
+transform = Transform3D(-7.6097095e-08, 0, -0.8999999, 0, 0.99999994, 0, 0.70000005, 0, -1.3828516e-07, -11.247454, -0.029818296, 45.001213)
+
+[node name="Floor5" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Road_sections" unique_id=623745918]
+transform = Transform3D(-1.0000001, 0, -1.1240073e-07, 0, 1.0000001, 0, 6.7995515e-08, 0, -1.0000004, -74.057175, 0, -27.916666)
+use_collision = true
+size = Vector3(97, 0.3, 3.0440674)
+material = SubResource("StandardMaterial3D_i5arm")
+
+[node name="Floor4" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Road_sections" unique_id=2069005788]
+transform = Transform3D(-1.5365018e-07, 0, 1.2857145, 0, 1.0000001, 0, -0.7777779, 0, -1.0871017e-07, -53.607162, 0, -29.005556)
+use_collision = true
+size = Vector3(30.1, 0.3, 3.0440674)
+material = SubResource("StandardMaterial3D_i5arm")
+
+[node name="Floor13" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Road_sections" unique_id=313667415]
+transform = Transform3D(-1.5365018e-07, 0, 1.2857145, 0, 1.0000001, 0, -0.7777779, 0, -1.0871017e-07, -53.699783, 0, -57.583336)
+use_collision = true
+size = Vector3(42.5, 0.3, 39.3)
+material = SubResource("StandardMaterial3D_i5arm")
+
+[node name="Floor11" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Road_sections" unique_id=144144403]
+transform = Transform3D(-8.86514e-08, 0, 1.2857144, 0, 1.0000001, 0, -0.7777778, 0, 1.228635e-09, -27.22858, 0, -14.333332)
+use_collision = true
+size = Vector3(37.7, 0.3, 3.0440674)
+material = SubResource("StandardMaterial3D_i5arm")
+
+[node name="Floor12" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Road_sections" unique_id=562229336]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 0, 0, 0)
+use_collision = true
+size = Vector3(58.100002, 0.3, 3.0440674)
+material = SubResource("StandardMaterial3D_i5arm")
+
+[node name="Floor6" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Road_sections" unique_id=220460656]
+transform = Transform3D(1.7607418e-07, 0, -1.2857143, 0, 1, 0, 0.7777778, 0, 8.6194156e-08, -84.621445, 0, -15.588884)
+use_collision = true
+size = Vector3(35.2, 0.3, 3.0440674)
+material = SubResource("StandardMaterial3D_i5arm")
+
+[node name="Floor7" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Road_sections" unique_id=1783684864]
+transform = Transform3D(-1.0000001, 0, -1.1240072e-07, 0, 1, 0, 6.7995494e-08, 0, -1.0000001, -102.67145, 0, -3.527772)
+use_collision = true
+size = Vector3(40, 0.3, 3.0440674)
+material = SubResource("StandardMaterial3D_i5arm")
+
+[node name="Floor8" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Road_sections" unique_id=346007632]
+transform = Transform3D(-8.865138e-08, 0, 1.2857143, 0, 1, 0, -0.7777778, 0, 1.2286208e-09, -120.52861, 0, -47.316658)
+use_collision = true
+size = Vector3(116.6, 0.3, 3.0440674)
+material = SubResource("StandardMaterial3D_i5arm")
+
+[node name="Floor10" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Road_sections" unique_id=1722527876]
+transform = Transform3D(-8.865138e-08, 0, 1.2857143, 0, 1, 0, -0.7777778, 0, 1.2286208e-09, 28.471428, 0, -45.48889)
+use_collision = true
+size = Vector3(121.3, 0.3, 3.0440674)
+material = SubResource("StandardMaterial3D_i5arm")
+
+[node name="Floor9" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Road_sections" unique_id=396170513]
+transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 7.1054274e-15, 0, 1.0000001, -45.135735, 0, -90.87223)
+use_collision = true
+size = Vector3(151.1, 0.3, 3.0440674)
+material = SubResource("StandardMaterial3D_i5arm")
+
+[node name="Ceiling_Entry_front_Gate" type="CSGBox3D" parent="Pumkin_Tower_Fortress" unique_id=1073711868]
+transform = Transform3D(0.7, 0, 0, 0, 1, 0, 0, 0, 0.9000002, -1.5124477, 5.7701817, 7.556369)
+use_collision = true
+size = Vector3(30.6, 0.3, 6)
+
+[node name="Wall_Right_Side" type="CSGBox3D" parent="Pumkin_Tower_Fortress/Ceiling_Entry_front_Gate" unique_id=607534746]
+transform = Transform3D(1, 0, 0, 0, -3.934025e-08, -1, 0, 1, -4.856821e-08, 0.061230004, -3.0929317, 2.1511354)
+use_collision = true
+size = Vector3(30.47754, 1.3000001, 6)
+
+[node name="Window_Entry_Right" type="CSGCylinder3D" parent="Pumkin_Tower_Fortress/Ceiling_Entry_front_Gate" unique_id=981713804]
+transform = Transform3D(-1, 1.0069253e-09, 1.4860564e-07, -1.4611318e-20, -1.0088137, 0.019407623, 8.7422784e-08, 0.0115179485, 1.6998508, -7.2244844, -2.4876425, 2.2283554)
+operation = 2
+height = 3.2
+
+[node name="Window_Entry_Right2" type="CSGCylinder3D" parent="Pumkin_Tower_Fortress/Ceiling_Entry_front_Gate" unique_id=1202910907]
+transform = Transform3D(-1, 1.0069253e-09, 1.4860564e-07, -1.4611318e-20, -1.0088137, 0.019407623, 8.7422784e-08, 0.0115179485, 1.6998508, 8.775516, -2.4876425, 2.2283554)
+operation = 2
+height = 3.2
+
+[node name="Window_Entry_Right3" type="CSGCylinder3D" parent="Pumkin_Tower_Fortress/Ceiling_Entry_front_Gate" unique_id=501625592]
+transform = Transform3D(-1, 1.0069253e-09, 1.4860564e-07, -1.439956e-20, -1.0088137, 0.019407623, 8.7422784e-08, 0.011517948, 1.6998508, 0.061230063, -2.4876425, 2.2283554)
+operation = 2
+height = 3.2
+
+[node name="BaseFloor" type="CSGBox3D" parent="Pumkin_Tower_Fortress" unique_id=311255001]
+transform = Transform3D(0.7, 0, 0, 0, 1, 0, 0, 0, 0.9000501, 29.177546, -0.32981837, 14.076508)
+use_collision = true
+size = Vector3(273.4, 0.3, 299.6)
+material = SubResource("StandardMaterial3D_wc5p8")
+
+[node name="Floor2" type="CSGBox3D" parent="Pumkin_Tower_Fortress/BaseFloor" unique_id=796370189]
+transform = Transform3D(0.999996, 0, 0, 0, 1, 0, 0, 0, 1.000029, -82.18564, 0.30000007, -7.872216)
+use_collision = true
+size = Vector3(95.5, 0.3, 6.2000003)
+material = SubResource("StandardMaterial3D_i5arm")
+
+[node name="FloorWW" type="CSGBox3D" parent="Pumkin_Tower_Fortress/BaseFloor" unique_id=106466877]
+transform = Transform3D(0.9999972, 0, 0, 0, 1, 0, 0, 0, 1.0000212, -83.35709, 0, -7.6057405)
+use_collision = true
+size = Vector3(95.9, 0.3, 3.0440674)
+material = SubResource("StandardMaterial3D_i5arm")
+
+[node name="Wall_Left_Side" type="CSGBox3D" parent="Pumkin_Tower_Fortress" unique_id=1799539621]
+transform = Transform3D(0.7, 0, 0, 0, -3.934025e-08, -1, 0, 0.9000002, -4.37114e-08, -1.4695867, 2.7272499, 5.6223907)
+use_collision = true
+size = Vector3(30.47754, 1.3000001, 6.1)
+
+[node name="Left_Side_Window" type="CSGCylinder3D" parent="Pumkin_Tower_Fortress/Wall_Left_Side" unique_id=1120166189]
+transform = Transform3D(-1, 1.0069253e-09, 1.4860564e-07, 8.7422784e-08, 0.011518012, 1.6998508, -3.4392163e-15, 1.0088137, -0.01940769, 0, -0.06722474, -0.55528903)
+operation = 2
+height = 3.2
+
+[node name="Left_side_window" type="CSGCylinder3D" parent="Pumkin_Tower_Fortress/Wall_Left_Side" unique_id=821084083]
+transform = Transform3D(-1, 1.0069253e-09, 1.4860564e-07, 8.7422784e-08, 0.011518017, 1.6998508, -3.4392153e-15, 1.0088137, -0.01940769, 8.857146, -0.06722486, -0.55528903)
+operation = 2
+height = 3.2
+
+[node name="Left_side_window2" type="CSGCylinder3D" parent="Pumkin_Tower_Fortress/Wall_Left_Side" unique_id=504371214]
+transform = Transform3D(-1, 1.0069253e-09, 1.4860564e-07, 8.7422784e-08, 0.011518015, 1.6998508, -3.439216e-15, 1.0088137, -0.01940769, -7.571429, -0.06722486, -0.55528903)
+operation = 2
+height = 3.2
+
+[node name="CSGTorus3D" type="CSGTorus3D" parent="Pumkin_Tower_Fortress" unique_id=1462980588]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1.0000002, 34.200005, 59.199993, 10.900005)

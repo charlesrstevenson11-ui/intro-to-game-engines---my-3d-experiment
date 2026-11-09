@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cvlwa6x1bx2kq"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_u2d4l"]
+emission_shape = 3
+emission_box_extents = Vector3(400, 5, 400)
+direction = Vector3(0, -1, 0)
+spread = 0.0
+initial_velocity_min = 10.0
+initial_velocity_max = 10.0
+gravity = Vector3(0, -20, 0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4dv3d"]
+albedo_color = Color(0.6627451, 0.78431374, 0.8509804, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_n048l"]
+material = SubResource("StandardMaterial3D_4dv3d")
+radius = 0.152
+height = 1.5
+radial_segments = 24
+rings = 8
+
+[node name="rain_time" type="Node3D" unique_id=1714374787]
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="." unique_id=541071506]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.4776208, 0)
+amount = 10000
+lifetime = 10.14
+process_material = SubResource("ParticleProcessMaterial_u2d4l")
+draw_pass_1 = SubResource("SphereMesh_n048l")
