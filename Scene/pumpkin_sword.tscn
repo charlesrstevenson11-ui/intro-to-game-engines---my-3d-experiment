@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://dj81v7vtiwcj4"]
+
+[ext_resource type="PackedScene" uid="uid://c12hr5vvhwc62" path="res://addons/Blender_Assets/Pumpkinsword_blender.glb" id="1_tjrdc"]
+[ext_resource type="Texture2D" uid="uid://bxwvrbu58l3th" path="res://addons/textures/brass_vase_03_rough_4k.exr" id="2_3tl0k"]
+[ext_resource type="Texture2D" uid="uid://ctgh7niwbdo31" path="res://addons/textures/brass_vase_03_diff_4k.jpg" id="3_sc88t"]
+[ext_resource type="Texture2D" uid="uid://cxc2v4jf184a0" path="res://addons/textures/PTP-Ground_02-512x512.webp" id="4_fewmp"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k2mdm"]
+diffuse_mode = 3
+specular_mode = 1
+albedo_color = Color(0.8730539, 0.578309, 0.18656653, 1)
+albedo_texture = ExtResource("2_3tl0k")
+metallic = 1.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qnp2s"]
+albedo_color = Color(1, 0.14117648, 0.16862746, 1)
+albedo_texture = ExtResource("3_sc88t")
+albedo_texture_force_srgb = true
+metallic = 0.98
+metallic_specular = 0.84
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w3x8h"]
+diffuse_mode = 3
+albedo_color = Color(0.78618, 0.31351167, 0, 1)
+albedo_texture = ExtResource("4_fewmp")
+albedo_texture_force_srgb = true
+metallic_specular = 0.03
+roughness = 0.2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jbk84"]
+albedo_texture = ExtResource("2_3tl0k")
+
+[node name="Pumpkin_sword" type="Node3D" unique_id=1120908336]
+
+[node name="Pumpkinsword_blender" parent="." unique_id=1772136291 instance=ExtResource("1_tjrdc")]
+transform = Transform3D(0.43770796, 0, 0, 0, 0.48058236, 0, 0, 0, 0.3300544, -0.1956842, -0.28684032, 1.0133736)
+
+[node name="Sphere" parent="Pumpkinsword_blender" index="0" unique_id=1975735218]
+surface_material_override/0 = SubResource("StandardMaterial3D_k2mdm")
+
+[node name="Sphere_001" parent="Pumpkinsword_blender" index="1" unique_id=1038195353]
+surface_material_override/0 = SubResource("StandardMaterial3D_k2mdm")
+
+[node name="Sphere_002" parent="Pumpkinsword_blender" index="2" unique_id=264888933]
+surface_material_override/0 = SubResource("StandardMaterial3D_k2mdm")
+
+[node name="Sphere_003" parent="Pumpkinsword_blender" index="3" unique_id=33134285]
+surface_material_override/0 = SubResource("StandardMaterial3D_k2mdm")
+
+[node name="Torus" parent="Pumpkinsword_blender" index="4" unique_id=571008366]
+surface_material_override/0 = SubResource("StandardMaterial3D_qnp2s")
+
+[node name="Cylinder" parent="Pumpkinsword_blender" index="5" unique_id=266531463]
+surface_material_override/0 = SubResource("StandardMaterial3D_w3x8h")
+
+[node name="Cylinder_001" parent="Pumpkinsword_blender" index="6" unique_id=1357520423]
+surface_material_override/0 = SubResource("StandardMaterial3D_w3x8h")
+
+[node name="Sphere_004" parent="Pumpkinsword_blender" index="7" unique_id=1843625248]
+surface_material_override/0 = SubResource("StandardMaterial3D_jbk84")
+
+[node name="Torus_001" parent="Pumpkinsword_blender" index="8" unique_id=952255542]
+surface_material_override/0 = SubResource("StandardMaterial3D_qnp2s")
+
+[node name="Torus_002" parent="Pumpkinsword_blender" index="9" unique_id=896795112]
+surface_material_override/0 = SubResource("StandardMaterial3D_qnp2s")
+
+[editable path="Pumpkinsword_blender"]

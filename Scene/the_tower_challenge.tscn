@@ -10,7 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://c1t85vpfmseeu" path="res://Scene/Blade_spin.tscn" id="6_d6bb6"]
 [ext_resource type="Texture2D" uid="uid://b6kygc837jv84" path="res://addons/textures/stacked_stone_wall_diff_4k.jpg" id="7_34sf7"]
 [ext_resource type="Texture2D" uid="uid://bblrdeqrdb8xc" path="res://Assets/textures/rustic_stone_wall_02_diff_4k.jpg" id="7_qpu10"]
-[ext_resource type="PackedScene" uid="uid://cnalslgcgpg53" path="res://enemy_slime.tscn" id="11_34sf7"]
+[ext_resource type="PackedScene" uid="uid://cnalslgcgpg53" path="res://Scene/enemy_slime.tscn" id="11_34sf7"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b1rgh"]
 albedo_texture = ExtResource("2_l7sq0")

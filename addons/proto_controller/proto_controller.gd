@@ -53,15 +53,29 @@ var freeflying : bool = false
 @onready var head: Node3D = $Head
 @onready var collider: CollisionShape3D = $Collider
 
+#sword combat/shield
+@onready var sword_holder: Node3D = $Head/Camera3D/sword_holder
+@onready var shield_holder: Node3D = $Head/Camera3D/shield_holder
+var is_attacking: bool = false
+var is_blocking: bool = false
+var light_attack_duration: float = 0.20
+var heavy_attack_duration: float = 0.70
+
+var sword_default_rotation: Vector3
+var shield_default_rotation: Vector3
 func _ready() -> void:
 	check_input_mappings()
 	look_rotation.y = rotation.y
 	look_rotation.x = head.rotation.x
-
+	sword_default_rotation = sword_holder.rotation_degrees
+	shield_default_rotation = shield_holder.rotation_degrees
 func _unhandled_input(event: InputEvent) -> void:
 	# Mouse capturing
-	if Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT):
-		capture_mouse()
+	if event is InputEventMouseButton and event.pressed:
+		if event.button_index == MOUSE_BUTTON_LEFT:
+			if not mouse_captured:
+				capture_mouse()
+				
 	if Input.is_key_pressed(KEY_ESCAPE):
 		release_mouse()
 	
@@ -69,6 +83,12 @@ func _unhandled_input(event: InputEvent) -> void:
 	if mouse_captured and event is InputEventMouseMotion:
 		rotate_look(event.relative)
 	
+	# Combat Input
+	if Input.is_action_just_pressed("light_attack"):
+		light_attack()
+
+	if Input.is_action_just_pressed("heavy_attack"):
+		heavy_attack()
 	# Toggle freefly mode
 	if can_freefly and Input.is_action_just_pressed(input_freefly):
 		if not freeflying:
@@ -116,6 +136,15 @@ func _physics_process(delta: float) -> void:
 		velocity.y = 0
 	
 	# Use velocity to actually move
+	
+	# Shield block
+	if Input.is_action_pressed("shield_block"):
+		is_blocking = true
+		shield_holder.rotation_degrees.x = 18
+		shield_holder.rotation_degrees.y = -2
+	else:
+		is_blocking = false
+		shield_holder.rotation_degrees = shield_default_rotation
 	move_and_slide()
 
 
@@ -176,3 +205,27 @@ func check_input_mappings():
 	if can_freefly and not InputMap.has_action(input_freefly):
 		push_error("Freefly disabled. No InputAction found for input_freefly: " + input_freefly)
 		can_freefly = false
+		
+func light_attack() -> void:
+	if is_attacking:
+		return
+	is_attacking = true
+	sword_holder.rotation_degrees.x -= 35
+	sword_holder.rotation_degrees.y += 25
+	sword_holder.rotation_degrees.z += 15
+	await get_tree().create_timer(light_attack_duration).timeout
+	sword_holder.rotation_degrees = sword_default_rotation
+	is_attacking = false
+
+func heavy_attack() -> void:
+	if is_attacking:
+		return
+	is_attacking = true
+	
+	sword_holder.rotation_degrees.x -= 65
+	sword_holder.rotation_degrees.y += 25
+	sword_holder.rotation_degrees.z += 15
+	
+	await get_tree().create_timer(heavy_attack_duration).timeout
+	sword_holder.rotation_degrees = sword_default_rotation
+	is_attacking = false

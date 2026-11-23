@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cr0vh2rm3nivk"]
+
+[ext_resource type="PackedScene" uid="uid://6ruypk3ucxll" path="res://pumpkin_knight_helmet.glb" id="1_mjayj"]
+[ext_resource type="Texture2D" uid="uid://ctgh7niwbdo31" path="res://addons/textures/brass_vase_03_diff_4k.jpg" id="2_qxj2d"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rmi2j"]
+albedo_color = Color(1, 0.6313726, 0.05490196, 1)
+albedo_texture = ExtResource("2_qxj2d")
+metallic = 1.0
+
+[node name="pumpkin_knight_helmet" type="Node3D" unique_id=196885727]
+
+[node name="pumpkin_knight_helmet" parent="." unique_id=935076998 instance=ExtResource("1_mjayj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.21775985, 0.025394976, 0.56035495)
+
+[node name="Sphere" parent="pumpkin_knight_helmet" index="0" unique_id=1060726398]
+surface_material_override/0 = SubResource("StandardMaterial3D_rmi2j")
+
+[editable path="pumpkin_knight_helmet"]

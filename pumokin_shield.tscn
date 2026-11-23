@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://dyh2rw146dvol"]
+
+[ext_resource type="PackedScene" uid="uid://dsxpkdpaoxd4y" path="res://addons/Blender_Assets/Pumpkinshield.glb" id="1_4o33a"]
+[ext_resource type="Texture2D" uid="uid://xdnmunlph4pk" path="res://addons/textures/textures/pumpkin_PNG86656.png" id="2_qknui"]
+[ext_resource type="Texture2D" uid="uid://ctgh7niwbdo31" path="res://addons/textures/brass_vase_03_diff_4k.jpg" id="3_vn3dr"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dwvlh"]
+albedo_texture = ExtResource("2_qknui")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g0h5q"]
+albedo_texture = ExtResource("3_vn3dr")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2gc4t"]
+albedo_texture = ExtResource("3_vn3dr")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4fvyi"]
+albedo_texture = ExtResource("3_vn3dr")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3oxfk"]
+albedo_texture = ExtResource("2_qknui")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rkn7q"]
+albedo_texture = ExtResource("3_vn3dr")
+
+[node name="pumokin_shield" type="Node3D" unique_id=2089340543]
+
+[node name="Pumpkinshield" parent="." unique_id=1855574283 instance=ExtResource("1_4o33a")]
+
+[node name="Sphere" parent="Pumpkinshield" index="0" unique_id=1168144725]
+surface_material_override/0 = SubResource("StandardMaterial3D_dwvlh")
+
+[node name="Sphere_001" parent="Pumpkinshield" index="1" unique_id=115476596]
+surface_material_override/0 = SubResource("StandardMaterial3D_dwvlh")
+
+[node name="Sphere_002" parent="Pumpkinshield" index="2" unique_id=1492157899]
+surface_material_override/0 = SubResource("StandardMaterial3D_dwvlh")
+
+[node name="Sphere_003" parent="Pumpkinshield" index="3" unique_id=39911784]
+surface_material_override/0 = SubResource("StandardMaterial3D_dwvlh")
+
+[node name="Torus" parent="Pumpkinshield" index="4" unique_id=1233252378]
+surface_material_override/0 = SubResource("StandardMaterial3D_g0h5q")
+
+[node name="Cylinder" parent="Pumpkinshield" index="5" unique_id=1064927148]
+transform = Transform3D(-0.035680838, 0.0036670053, -0.005476749, 0.0031229076, 0.046466038, -0.018982293, 0.0014673213, -0.00972338, -0.09277794, -0.16285934, 1.6199257, 0.40053874)
+surface_material_override/0 = SubResource("StandardMaterial3D_2gc4t")
+
+[node name="Cylinder_001" parent="Pumpkinshield" index="6" unique_id=1903216071]
+surface_material_override/0 = SubResource("StandardMaterial3D_4fvyi")
+
+[node name="Sphere_004" parent="Pumpkinshield" index="7" unique_id=2101221907]
+surface_material_override/0 = SubResource("StandardMaterial3D_3oxfk")
+
+[node name="Cylinder_002" parent="Pumpkinshield" index="8" unique_id=1609947653]
+surface_material_override/0 = SubResource("StandardMaterial3D_rkn7q")
+
+[editable path="Pumpkinshield"]

@@ -1,6 +1,8 @@
-[gd_scene load_steps=5 format=3 uid="uid://bs72ogkvdd7d6"]
+[gd_scene format=3 uid="uid://bs72ogkvdd7d6"]
 
-[ext_resource type="Script" path="res://addons/proto_controller/proto_controller.gd" id="1_ucva2"]
+[ext_resource type="Script" uid="uid://c5cg2j035ohw5" path="res://addons/proto_controller/proto_controller.gd" id="1_ucva2"]
+[ext_resource type="PackedScene" uid="uid://dj81v7vtiwcj4" path="res://Scene/pumpkin_sword.tscn" id="2_wr06p"]
+[ext_resource type="PackedScene" uid="uid://dyh2rw146dvol" path="res://pumokin_shield.tscn" id="3_5hfox"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iof21"]
 albedo_color = Color(0.91806, 0.575202, 0.222449, 1)
@@ -13,20 +15,38 @@ height = 1.8
 radius = 0.4
 height = 1.8
 
-[node name="ProtoController" type="CharacterBody3D"]
+[sub_resource type="SphereMesh" id="SphereMesh_u2d4l"]
+
+[node name="ProtoController" type="CharacterBody3D" unique_id=1979006986]
 script = ExtResource("1_ucva2")
 
-[node name="Mesh" type="MeshInstance3D" parent="."]
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1924464962]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
 material_override = SubResource("StandardMaterial3D_iof21")
 cast_shadow = 0
 mesh = SubResource("CapsuleMesh_ucva2")
 
-[node name="Collider" type="CollisionShape3D" parent="."]
+[node name="Collider" type="CollisionShape3D" parent="." unique_id=1147924397]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
 shape = SubResource("CapsuleShape3D_iof21")
 
-[node name="Head" type="Node3D" parent="."]
+[node name="Head" type="Node3D" parent="." unique_id=134847403]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, 0)
 
-[node name="Camera3D" type="Camera3D" parent="Head"]
+[node name="headmesh" type="MeshInstance3D" parent="Head" unique_id=1029544452]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.64000005, 0, 0.29999995, 0)
+mesh = SubResource("SphereMesh_u2d4l")
+
+[node name="Camera3D" type="Camera3D" parent="Head" unique_id=6611174]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.20000005, -0.10000001)
+current = true
+
+[node name="sword_holder" type="Marker3D" parent="Head/Camera3D" unique_id=103832066]
+
+[node name="Pumpkin_sword" parent="Head/Camera3D/sword_holder" unique_id=1120908336 instance=ExtResource("2_wr06p")]
+transform = Transform3D(1.4901161e-08, 0, -0.99999994, 0, 1.1, 0, 0.99999994, 0, 1.4901161e-08, 1.5, -0.70000005, -0.29999995)
+
+[node name="shield_holder" type="Marker3D" parent="Head/Camera3D" unique_id=825399636]
+
+[node name="pumokin_shield" parent="Head/Camera3D/shield_holder" unique_id=2089340543 instance=ExtResource("3_5hfox")]
+transform = Transform3D(0.46375424, 0, 0.22525996, 0, 0.6826645, 0, -0.13184492, 0, 0.7923345, -0.5697429, -1.6321955, -0.64757776)
