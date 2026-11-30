@@ -2,7 +2,8 @@
 
 [ext_resource type="Script" uid="uid://c5cg2j035ohw5" path="res://addons/proto_controller/proto_controller.gd" id="1_ucva2"]
 [ext_resource type="PackedScene" uid="uid://dj81v7vtiwcj4" path="res://Scene/pumpkin_sword.tscn" id="2_wr06p"]
-[ext_resource type="PackedScene" uid="uid://dyh2rw146dvol" path="res://pumokin_shield.tscn" id="3_5hfox"]
+[ext_resource type="PackedScene" uid="uid://dyh2rw146dvol" path="res://Scene/pumokin_shield.tscn" id="3_5hfox"]
+[ext_resource type="AudioStream" uid="uid://cbsnljfdo6qkk" path="res://sword_hitting_a_ceme_#4-1795462216546.mp3" id="4_6dqce"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iof21"]
 albedo_color = Color(0.91806, 0.575202, 0.222449, 1)
@@ -50,3 +51,6 @@ transform = Transform3D(1.4901161e-08, 0, -0.99999994, 0, 1.1, 0, 0.99999994, 0,
 
 [node name="pumokin_shield" parent="Head/Camera3D/shield_holder" unique_id=2089340543 instance=ExtResource("3_5hfox")]
 transform = Transform3D(0.46375424, 0, 0.22525996, 0, 0.6826645, 0, -0.13184492, 0, 0.7923345, -0.5697429, -1.6321955, -0.64757776)
+
+[node name="SwordSound" type="AudioStreamPlayer3D" parent="." unique_id=1523904456]
+stream = ExtResource("4_6dqce")

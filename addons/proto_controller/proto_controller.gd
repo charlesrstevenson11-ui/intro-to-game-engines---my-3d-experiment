@@ -210,6 +210,7 @@ func light_attack() -> void:
 	if is_attacking:
 		return
 	is_attacking = true
+	$SwordSound.play()
 	sword_holder.rotation_degrees.x -= 35
 	sword_holder.rotation_degrees.y += 25
 	sword_holder.rotation_degrees.z += 15
@@ -221,6 +222,7 @@ func heavy_attack() -> void:
 	if is_attacking:
 		return
 	is_attacking = true
+	$SwordSound.play()
 	
 	sword_holder.rotation_degrees.x -= 65
 	sword_holder.rotation_degrees.y += 25

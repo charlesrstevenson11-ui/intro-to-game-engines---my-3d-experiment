@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cnalslgcgpg53"]
 
-[ext_resource type="PackedScene" uid="uid://cuahow71efw5f" path="res://enemy_saliva.tscn" id="1_acxig"]
+[ext_resource type="PackedScene" uid="uid://cuahow71efw5f" path="res://Scene/enemy_saliva.tscn" id="1_acxig"]
 [ext_resource type="PackedScene" uid="uid://ch53sm553f2eg" path="res://addons/Blender_Assets/Pumpkin_slime.glb" id="1_b3bix"]
 [ext_resource type="Texture2D" uid="uid://ddprscrpsofah" path="res://demo/assets/textures/ground037_alb_ht.png" id="2_shn5r"]
 [ext_resource type="Texture2D" uid="uid://bkjxl00xvv15q" path="res://Assets/textures/brass_vase_03_rough_4k.exr" id="3_acxig"]
