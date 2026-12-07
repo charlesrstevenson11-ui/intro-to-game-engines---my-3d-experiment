@@ -1,9 +1,13 @@
 [gd_scene format=3 uid="uid://bs72ogkvdd7d6"]
 
 [ext_resource type="Script" uid="uid://c5cg2j035ohw5" path="res://addons/proto_controller/proto_controller.gd" id="1_ucva2"]
+[ext_resource type="PackedScene" uid="uid://ch5ypbwg3tbmp" path="res://pumpkin_light_attack.tscn" id="2_0rk7u"]
 [ext_resource type="PackedScene" uid="uid://dj81v7vtiwcj4" path="res://Scene/pumpkin_sword.tscn" id="2_wr06p"]
 [ext_resource type="PackedScene" uid="uid://dyh2rw146dvol" path="res://Scene/pumokin_shield.tscn" id="3_5hfox"]
 [ext_resource type="AudioStream" uid="uid://cbsnljfdo6qkk" path="res://sword_hitting_a_ceme_#4-1795462216546.mp3" id="4_6dqce"]
+[ext_resource type="AudioStream" uid="uid://y04sl23wca7n" path="res://A_mytical_magical_en_#4-1796606157660.wav" id="6_ujot4"]
+[ext_resource type="AudioStream" uid="uid://bned7j8v540w2" path="res://A_powerful_concentra_#4-1796606261257.wav" id="7_1tksx"]
+[ext_resource type="AudioStream" uid="uid://bj1n6l1mn4faf" path="res://PumpkinKnight_Attack.wav.wav" id="8_1tksx"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iof21"]
 albedo_color = Color(0.91806, 0.575202, 0.222449, 1)
@@ -20,6 +24,7 @@ height = 1.8
 
 [node name="ProtoController" type="CharacterBody3D" unique_id=1979006986]
 script = ExtResource("1_ucva2")
+magic_beam = ExtResource("2_0rk7u")
 
 [node name="Mesh" type="MeshInstance3D" parent="." unique_id=1924464962]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
@@ -47,6 +52,9 @@ current = true
 [node name="Pumpkin_sword" parent="Head/Camera3D/sword_holder" unique_id=1120908336 instance=ExtResource("2_wr06p")]
 transform = Transform3D(1.4901161e-08, 0, -0.99999994, 0, 1.1, 0, 0.99999994, 0, 1.4901161e-08, 1.5, -0.70000005, -0.29999995)
 
+[node name="MagicSpawn" type="Marker3D" parent="Head/Camera3D/sword_holder/Pumpkin_sword" unique_id=1547863934]
+transform = Transform3D(1, 0, 0, 0, 1.0000025, 0, 0, 0, 1, -0.24177697, 1.2927444, 1.0690418)
+
 [node name="shield_holder" type="Marker3D" parent="Head/Camera3D" unique_id=825399636]
 
 [node name="pumokin_shield" parent="Head/Camera3D/shield_holder" unique_id=2089340543 instance=ExtResource("3_5hfox")]
@@ -54,3 +62,13 @@ transform = Transform3D(0.46375424, 0, 0.22525996, 0, 0.6826645, 0, -0.13184492,
 
 [node name="SwordSound" type="AudioStreamPlayer3D" parent="." unique_id=1523904456]
 stream = ExtResource("4_6dqce")
+
+[node name="ChargeSound" type="AudioStreamPlayer" parent="." unique_id=329609416]
+stream = ExtResource("6_ujot4")
+pitch_scale = 3.33
+
+[node name="BlastSound" type="AudioStreamPlayer" parent="." unique_id=1392511947]
+stream = ExtResource("7_1tksx")
+
+[node name="AttackVoice" type="AudioStreamPlayer" parent="." unique_id=1627569953]
+stream = ExtResource("8_1tksx")

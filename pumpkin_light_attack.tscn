@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://ch5ypbwg3tbmp"]
+
+[ext_resource type="Script" uid="uid://cc02t3yat6j5h" path="res://pumpkin_light_attack.gd" id="1_sqxv1"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_u2d4l"]
+velocity_pivot = Vector3(0, 0, -1)
+spread = 3.0
+initial_velocity_min = 20.0
+initial_velocity_max = 20.0
+gravity = Vector3(0, 0, 0)
+scale_min = 0.049999997
+scale_max = 0.14999999
+color = Color(1, 0.6666667, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4dv3d"]
+vertex_color_use_as_albedo = true
+emission_enabled = true
+emission = Color(1, 0.6666667, 0, 1)
+emission_energy_multiplier = 3.0
+
+[sub_resource type="SphereMesh" id="SphereMesh_n048l"]
+material = SubResource("StandardMaterial3D_4dv3d")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_scx6k"]
+albedo_color = Color(1, 0.8666667, 0.4, 1)
+emission_enabled = true
+emission = Color(1, 0.8666667, 0.4, 1)
+emission_energy_multiplier = 5.0
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_jrx5g"]
+material = SubResource("StandardMaterial3D_scx6k")
+top_radius = 0.05
+bottom_radius = 0.05
+height = 10.0
+
+[node name="Pumpkin_Light_Attack" type="Node3D" unique_id=1707383631]
+script = ExtResource("1_sqxv1")
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="." unique_id=326427375]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+amount = 150
+amount_ratio = 0.5
+process_material = SubResource("ParticleProcessMaterial_u2d4l")
+draw_pass_1 = SubResource("SphereMesh_n048l")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=591442020]
+transform = Transform3D(1.9106855e-15, -4.371139e-08, 1, -1, -4.371139e-08, 0, 4.371139e-08, -1, -4.371139e-08, 0, 0, 0)
+mesh = SubResource("CylinderMesh_jrx5g")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1737953508]
+light_color = Color(1, 0.6666667, 0, 1)
+light_energy = 3.0

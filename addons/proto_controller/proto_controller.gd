@@ -43,11 +43,17 @@ extends CharacterBody3D
 @export var input_sprint : String = "sprint"
 ## Name of Input Action to toggle freefly mode.
 @export var input_freefly : String = "freefly"
+@export var pumpkin_energy_bar: ProgressBar
 
 var mouse_captured : bool = false
 var look_rotation : Vector2
 var move_speed : float = 0.0
 var freeflying : bool = false
+
+# Pumpkin Energy
+var pumpkin_energy: float = 100.0
+var max_pumpkin_energy: float = 100.00
+var pumpkin_attack_cost: float = 25.0
 
 ## IMPORTANT REFERENCES
 @onready var head: Node3D = $Head
@@ -56,6 +62,8 @@ var freeflying : bool = false
 #sword combat/shield
 @onready var sword_holder: Node3D = $Head/Camera3D/sword_holder
 @onready var shield_holder: Node3D = $Head/Camera3D/shield_holder
+@onready var magic_spawn: Marker3D = $Head/Camera3D/sword_holder/Pumpkin_sword/MagicSpawn
+@export var magic_beam: PackedScene
 var is_attacking: bool = false
 var is_blocking: bool = false
 var light_attack_duration: float = 0.20
@@ -89,6 +97,10 @@ func _unhandled_input(event: InputEvent) -> void:
 
 	if Input.is_action_just_pressed("heavy_attack"):
 		heavy_attack()
+		
+	if event.is_action_pressed("magic_attack"):
+		magic_attack()
+		
 	# Toggle freefly mode
 	if can_freefly and Input.is_action_just_pressed(input_freefly):
 		if not freeflying:
@@ -230,4 +242,38 @@ func heavy_attack() -> void:
 	
 	await get_tree().create_timer(heavy_attack_duration).timeout
 	sword_holder.rotation_degrees = sword_default_rotation
+	is_attacking = false
+	
+func magic_attack() -> void:
+	if is_attacking or is_blocking:
+		return
+	
+	if pumpkin_energy < pumpkin_attack_cost:
+		return
+		
+	pumpkin_energy -= pumpkin_attack_cost
+	pumpkin_energy_bar.value = pumpkin_energy
+	is_attacking = true
+	var original_position = sword_holder.position
+	
+	# Draw sword back
+	$ChargeSound.play()
+	$AttackVoice.play()
+	sword_holder.position.z += 0.3
+	await get_tree().create_timer(1.5).timeout
+	
+	# Thrust sword forward
+	sword_holder.position.z -= 0.6
+	sword_holder.rotation_degrees.x -= 65
+	$SwordSound.play()
+	var beam = magic_beam.instantiate()
+	get_tree().current_scene.add_child(beam)
+	beam.global_position = magic_spawn.global_position
+	beam.global_rotation = $Head/Camera3D.global_rotation
+	$BlastSound.play()
+	await get_tree().create_timer(0.3).timeout
+	
+	# Return sword to normal
+	sword_holder.rotation_degrees = sword_default_rotation
+	sword_holder.position = original_position
 	is_attacking = false
